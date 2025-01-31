@@ -1,4 +1,4 @@
-# This page provides a description of a regression test suite for the plugin
+This page provides a description of a regression test suite for the plugin
 
 ## Some instructions
 
