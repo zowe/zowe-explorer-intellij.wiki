@@ -44,5 +44,5 @@ VB
 ## Consistency tracking
 
 To track the consistency of the test suite, the next list is used:
-- [ ] [Allocate data sets](#Allocate-data-sets)
+- [ ] [Allocate data sets](#Allocate-data-sets). Related issue: [#282](https://github.com/zowe/zowe-explorer-intellij/issues/282)
 
