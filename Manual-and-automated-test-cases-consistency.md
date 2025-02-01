@@ -71,6 +71,11 @@ There is a regression test suite exists for the plugin. To mark the consistency 
 | $${\color{green}6}$$ | $${\color{green}A23.A23}$$ | $${\color{green}PO}$$ | $${\color{green}TRK}$$ | $${\color{green}10}$$ | $${\color{green}0}$$ | $${\color{green}1}$$ | $${\color{green}FB}$$ | $${\color{green}80}$$ | $${\color{green}-1}$$ | $${\color{green}0}$$ |
 | $${\color{green}7}$$ | $${\color{green}A23.A23}$$ | $${\color{green}PO}$$ | $${\color{green}TRK}$$ | $${\color{green}10}$$ | $${\color{green}0}$$ | $${\color{green}1}$$ | $${\color{green}FB}$$ | $${\color{green}80}$$ | $${\color{green}3200}$$ | $${\color{green}-1}$$ |
 
+### Create member in partitioned data set
+
+1. $${\color{orange}Click \space with \space the \space right \space mouse \space button \space on \space any \space library \space type \space data \space set. \space Click \space New \space -> \space Member. \space Enter \space the \space new \space member \space name \space and \space click \space ok.}$$
+2. $${\color{orange}Try \space to \space create \space members \space with \space invalid \space names \space (too \space long, \space start \space with \space digit, \space contain \space incorrect \space chars).}$$
+
 ## Consistency tracking
 
 To track the consistency of the test suite, the next list is used:
