@@ -5,7 +5,6 @@ This page provides a description of a regression test suite for the plugin
 There is a regression test suite exists for the plugin. To mark the consistency between manual and automated regression test cases, some indications are applied:
 
 * $${\color{orange} this \space text \space means \space that \space the \space steps \space are \space present \space in \space manual \space test \space suite \space and \space are \space missing \space in \space automated \space test \space suite}$$
-* $${\color{green} this \space text \space means \space that \space the \space steps \space are \space present \space in \space automated \space test \space suite \space and \space are \space missing \space in \space manual \space test \space suite}$$
 
 ## Regression test suite
 
@@ -23,18 +22,18 @@ There is a regression test suite exists for the plugin. To mark the consistency 
    * VB
    * $${\color{orange} U }$$
 
-5. $${\color{green}Use \space dataset \space organizations:}$$
-   - $${\color{green}Partitioned \space (PO)}$$
-   - $${\color{green}Sequential \space (PS)}$$
-   - $${\color{green}Partitioned \space Extended \space (PO-E)}$$
-   - $${\color{green}Dataset \space parameters}$$
-   - $${\color{green}Allocation \space unit \space = \space 80}$$
-   - $${\color{green}Primary \space allocation \space = \space 10}$$
-   - $${\color{green}Secondary \space allocation \space = \space 1}$$
-   - $${\color{green}Directory \space = \space 1}$$
-   - $${\color{green}LRECL \space = \space 3200 \space if \space Format \space is \space "F" \space else \space 80}$$
-   - $${\color{green}Block \space size \space = \space 3200}$$
-   - $${\color{green}Average \space block \space Length \space = \space 0}$$
+5. Use dataset organizations:
+   - Partitioned (PO)
+   - Sequential (PS)
+   - Partitioned Extended (PO-E)
+   - Dataset parameters
+   - Allocation unit = 80
+   - Primary allocation = 10
+   - Secondary allocation = 1
+   - Directory = 1
+   - LRECL = 3200 if Format is "F" else 80
+   - Block size = 3200
+   - Average block Length = 0
 
 ### Allocating data sets with invalid parameters
 
@@ -79,19 +78,19 @@ There is a regression test suite exists for the plugin. To mark the consistency 
 ### Verify data sets and members properties
 
 1. $${\color{orange}Right \space click \space on \space dataset \space -> \space Properties}$$
-2. $${\color{green}Create:}$$
-   1. $${\color{green}Dataset:}$$
-      - $${\color{green}DsOrg: \space PS, \space Alloc \space unit: \space TRK, \space RECFM: \space VB, \space LRECL: \space 255}$$
-   2. $${\color{green}Member:}$$
-      - $${\color{green}Name: \space TESTM, \space vers: \space 1, \space mod: \space 0, \space c4date: \space 2015/08/12, \space m4date: \space 2015/08/12, \space cnorc: \space 22, \space inorc: \space 22, \space mnorc: \space 0, \space mtime: \space 05:48, \space msec: \space 43, \space user: \space IBMUSER, \space sclm: \space N}$$
-   3. $${\color{green}USS file:}$$
-      - $${\color{green}Name: \space testFile, \space mode: \space -rwxr--rw-, \space size: \space 20, \space uid: \space 0, \space user: \space ZOSMFAD, \space gid: \space 1, \space group: \space OMVSGRP, \space mtime: \space 2015-11-24T02:12:04}$$
-   4. $${\color{green}USS \space directory}$$
-      - $${\color{green}Name: \space testFolder, \space mode: \space drwxr--rw-, \space size: \space 888, \space uid: \space 0, \space user: \space ZOSMFAD, \space gid: \space 1, \space group: \space OMVSGRP, \space mtime: \space 2013-05-07T11:23:08}$$
-3. $${\color{green}Call \space and \space check \space property \space for \space the \space member}$$
-4. $${\color{green}Call \space and \space check \space property \space for \space the \space dataset}$$
-5. $${\color{green}Call \space and \space check \space property \space for \space the \space USS \space file}$$
-6. $${\color{green}Call \space and \space check \space property \space for \space the \space USS \space dir}$$
+2. Create:
+   1. Dataset:
+      - DsOrg: PS, Alloc unit: TRK, RECFM: VB, LRECL: 255
+   2. Member:
+      - Name: TESTM, vers: 1, mod: 0, c4date: 2015/08/12, m4date: 2015/08/12, cnorc: 22, inorc: 22, mnorc: 0, mtime: 05:48, msec: 43, user: IBMUSER, sclm: N
+   3. USS file:
+      - Name: testFile, mode: -rwxr--rw-, size: 20, uid: 0, user: ZOSMFAD, gid: 1, group: OMVSGRP, mtime: 2015-11-24T02:12:04
+   4. USS directory
+      - Name: testFolder, mode: drwxr--rw-, size: 888, uid: 0, user: ZOSMFAD, gid: 1, group: OMVSGRP, mtime: 2013-05-07T11:23:08
+3. Call and check property for the member
+4. Call and check property for the dataset
+5. Call and check property for the USS file
+6. Call and check property for the USS dir
 
 ## Consistency tracking
 
