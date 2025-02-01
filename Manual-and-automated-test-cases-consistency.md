@@ -41,8 +41,41 @@ VB
 +   - Average block Length = 0
 ```
 
+### Allocating data sets with invalid parameters
+
+1. Check all fields interface validation:
+
+   * Try to input invalid data set name
+```diff
+-   * Try to input text or special chars into numeric fields
+```
+
+2. Try to create data set with invalid combination of parameters (fill several different here):
+
+   1) Record format: V Record length: 1 Block size: 0
+   2) Record format: FB Record length: 255 Block size: 1
+   3) Record format: F Record length: 80 Block size: 1
+   4) Record format: VB Record length: 2 Block size: 1
+
+```diff
+- 3. Try to create data set with invalid combination and valid dataset and member name of parameters (fill several different here).
+- 
+-    1) preset: custom dataset, Record format: V Record length: 1 
+-    2) preset: sequential dataset, Record format: V Record length: 1 
+-    3) preset: PDS dataset, Record format: V Record length: 1 
+-    4) preset: PDS with empty member dataset, Record format: V Record length: 1
+-    5) preset: PDS with sample JCL member dataset, Record format: V Record length: 1
+
++ 4. Check next field config:
+```
+
+| # | DSN| Org | Prim Alloc | Sec Alloc | Dir | RecFM | LRECL | Blksz | Avg Blk Len |
+| - | - | - | - | - | - | - | - | - | - |
+| some | thing | some | thing | some | thing | some | thing | some | thing |
+
 ## Consistency tracking
 
 To track the consistency of the test suite, the next list is used:
 - [ ] [Allocate data sets](#Allocate-data-sets). Related issue: [#282](https://github.com/zowe/zowe-explorer-intellij/issues/282)
+- [ ] [Allocating data sets with invalid parameters](#Allocating-data-sets-with-invalid-parameters). Related issue: [#284](https://github.com/zowe/zowe-explorer-intellij/issues/284)
 
