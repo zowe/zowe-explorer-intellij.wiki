@@ -67,11 +67,17 @@ VB
 -    5) preset: PDS with sample JCL member dataset, Record format: V Record length: 1
 
 + 4. Check next field config:
++ 
++ | # | DSN| Org | Prim Alloc | Sec Alloc | Dir | RecFM | LRECL | Blksz | Avg Blk Len |
++ | - | - | - | - | - | - | - | - | - | - |
++ | 1 | A23456789.A | PO | TRK | 10 | 1 | 1 | FB | 80 | 3200 | 0 |
++ | 2 | A23.A23 | PO | TRK | -2 | 0 | 1 | FB | 80 | 3200 | 0 |
++ | 3 | A23.A23 | PO | TRK | 10 | 0 | 0 | FB | 80 | 3200 | 0 |
++ | 4 | A23.A23 | PO | TRK | 10 | 0 | 1 | FB | 0 | 3200 | 0 |
++ | 5 | A23.A23 | PO | TRK | 10 | -10 | 1 | FB | 80 | 3200 | 0 |
++ | 6 | A23.A23 | PO | TRK | 10 | 0 | 1 | FB | 80 | -1 | 0 |
++ | 7 | A23.A23 | PO | TRK | 10 | 0 | 1 | FB | 80 | 3200 | -1 |
 ```
-
-| # | DSN| Org | Prim Alloc | Sec Alloc | Dir | RecFM | LRECL | Blksz | Avg Blk Len |
-| - | - | - | - | - | - | - | - | - | - |
-| some | thing | some | thing | some | thing | some | thing | some | thing |
 
 ## Consistency tracking
 
