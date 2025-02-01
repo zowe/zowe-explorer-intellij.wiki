@@ -76,6 +76,23 @@ There is a regression test suite exists for the plugin. To mark the consistency 
 1. $${\color{orange}Click \space with \space the \space right \space mouse \space button \space on \space any \space library \space type \space data \space set. \space Click \space New \space -> \space Member. \space Enter \space the \space new \space member \space name \space and \space click \space ok.}$$
 2. $${\color{orange}Try \space to \space create \space members \space with \space invalid \space names \space (too \space long, \space start \space with \space digit, \space contain \space incorrect \space chars).}$$
 
+### Verify data sets and members properties
+
+1. $${\color{orange}Right \space click \space on \space dataset \space -> \space Properties}$$
+2. $${\color{green}Create:}$$
+   1. $${\color{green}Dataset:}$$
+      - $${\color{green}DsOrg: \space PS, \space Alloc \space unit: \space TRK, \space RECFM: \space VB, \space LRECL: \space 255}$$
+   2. $${\color{green}Member:}$$
+      - $${\color{green}Name: \space TESTM, \space vers: \space 1, \space mod: \space 0, \space c4date: \space 2015/08/12, \space m4date: \space 2015/08/12, \space cnorc: \space 22, \space inorc: \space 22, \space mnorc: \space 0, \space mtime: \space 05:48, \space msec: \space 43, \space user: \space IBMUSER, \space sclm: \space N}$$
+   3. $${\color{green}USS file:}$$
+      - $${\color{green}Name: \space testFile, \space mode: \space -rwxr--rw-, \space size: \space 20, \space uid: \space 0, \space user: \space ZOSMFAD, \space gid: \space 1, \space group: \space OMVSGRP, \space mtime: \space 2015-11-24T02:12:04}$$
+   4. $${\color{green}USS \space directory}$$
+      - $${\color{green}Name: \space testFolder, \space mode: \space drwxr--rw-, \space size: \space 888, \space uid: \space 0, \space user: \space ZOSMFAD, \space gid: \space 1, \space group: \space OMVSGRP, \space mtime: \space 2013-05-07T11:23:08}$$
+3. $${\color{green}Call \space and \space check \space property \space for \space the \space member}$$
+4. $${\color{green}Call \space and \space check \space property \space for \space the \space dataset}$$
+5. $${\color{green}Call \space and \space check \space property \space for \space the \space USS \space file}$$
+6. $${\color{green}Call \space and \space check \space property \space for \space the \space USS \space dir}$$
+
 ## Consistency tracking
 
 To track the consistency of the test suite, the next list is used:
