@@ -58,17 +58,17 @@ There is a regression test suite exists for the plugin. To mark the consistency 
    4) $${\color{orange}preset: \space PDS \space with \space empty \space member \space dataset, \space Record \space format: \space V \space Record \space length: \space 1}$$
    5) $${\color{orange}preset: \space PDS \space with \space sample \space JCL \space member \space dataset, \space Record \space format: \space V \space Record \space length: \space 1}$$
 
-4. $${\color{green}Check \space next \space field \space config:}$$
+4. Check next field config:
 
-| $${\color{green}\\#}$$ | $${\color{green}DSN}$$ | $${\color{green}Org}$$ | $${\color{green}Prim \space Alloc}$$ | $${\color{green}Sec \space Alloc}$$ | $${\color{green}Dir}$$ | $${\color{green}RecFM}$$ | $${\color{green}LRECL}$$ | $${\color{green}Blksz}$$ | $${\color{green}Avg \space Blk \space Len}$$ |
-| - | - | - | - | - | - | - | - | - | - |
-| $${\color{green}1}$$ | $${\color{green}A23456789.A}$$ | $${\color{green}PO}$$ | $${\color{green}TRK}$$ | $${\color{green}10}$$ | $${\color{green}1}$$ | $${\color{green}1}$$ | $${\color{green}FB}$$ | $${\color{green}80}$$ | $${\color{green}3200}$$ | $${\color{green}0}$$ |
-| $${\color{green}2}$$ | $${\color{green}A23.A23}$$ | $${\color{green}PO}$$ | $${\color{green}TRK}$$ | $${\color{green}-2}$$ | $${\color{green}0}$$ | $${\color{green}1}$$ | $${\color{green}FB}$$ | $${\color{green}80}$$ | $${\color{green}3200}$$ | $${\color{green}0}$$ |
-| $${\color{green}3}$$ | $${\color{green}A23.A23}$$ | $${\color{green}PO}$$ | $${\color{green}TRK}$$ | $${\color{green}10}$$ | $${\color{green}0}$$ | $${\color{green}0}$$ | $${\color{green}FB}$$ | $${\color{green}80}$$ | $${\color{green}3200}$$ | $${\color{green}0}$$ |
-| $${\color{green}4}$$ | $${\color{green}A23.A23}$$ | $${\color{green}PO}$$ | $${\color{green}TRK}$$ | $${\color{green}10}$$ | $${\color{green}0}$$ | $${\color{green}1}$$ | $${\color{green}FB}$$ | $${\color{green}0}$$ | $${\color{green}3200}$$ | $${\color{green}0}$$ |
-| $${\color{green}5}$$ | $${\color{green}A23.A23}$$ | $${\color{green}PO}$$ | $${\color{green}TRK}$$ | $${\color{green}10}$$ | $${\color{green}-10}$$ | $${\color{green}1}$$ | $${\color{green}FB}$$ | $${\color{green}80}$$ | $${\color{green}3200}$$ | $${\color{green}0}$$ |
-| $${\color{green}6}$$ | $${\color{green}A23.A23}$$ | $${\color{green}PO}$$ | $${\color{green}TRK}$$ | $${\color{green}10}$$ | $${\color{green}0}$$ | $${\color{green}1}$$ | $${\color{green}FB}$$ | $${\color{green}80}$$ | $${\color{green}-1}$$ | $${\color{green}0}$$ |
-| $${\color{green}7}$$ | $${\color{green}A23.A23}$$ | $${\color{green}PO}$$ | $${\color{green}TRK}$$ | $${\color{green}10}$$ | $${\color{green}0}$$ | $${\color{green}1}$$ | $${\color{green}FB}$$ | $${\color{green}80}$$ | $${\color{green}3200}$$ | $${\color{green}-1}$$ |
+| # | DSN | Org | Unit | Prim Alloc | Sec Alloc | Dir | RecFM | LRECL | Blksz | Avg Blk Len |
+| - | - | - | - | - | - | - | - | - | - | - |
+| 1 | A23456789.A | PO | TRK | 10 | 1 | 1 | FB | 80 | 3200 | 0 |
+| 2 | A23.A23 | PO | TRK | -2 | 0 | 1 | FB | 80 | 3200 | 0 |
+| 3 | A23.A23 | PO | TRK | 10 | 0 | 0 | FB | 80 | 3200 | 0 |
+| 4 | A23.A23 | PO | TRK | 10 | 0| 1 | FB | 0 | 3200 | 0 |
+| 5 | A23.A23 | PO | TRK | 10 | -10 | 1 | FB | 80 | 3200 | 0 |
+| 6 | A23.A23 | PO | TRK | 10 | 0 | 1 | FB | 80 | -1 | 0 |
+| 7 | A23.A23 | PO | TRK | 10 | 0 | 1 | FB | 80 | 3200 | -1 |
 
 ### Create member in partitioned data set
 
