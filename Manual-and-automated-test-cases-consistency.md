@@ -3,10 +3,9 @@ This page provides a description of a regression test suite for the plugin
 ## Some instructions
 
 There is a regression test suite exists for the plugin. To mark the consistency between manual and automated regression test cases, some indications are applied:
-```diff
-- this text means that the steps are present in manual test suite and are missing in automated test suite
-+ this text means that the steps are present in automated test suite and are missing in manual test suite
-```
+
+* $${\color{orange} this \space text \space means \space that \space the \space steps \space are \space present \space in \space manual \space test \space suite \space and \space are \space missing \space in \space automated \space test \space suite}$$
+* $${\color{green} this \space text \space means \space that \space the \space steps \space are \space present \space in \space automated \space test \space suite \space and \space are \space missing \space in \space manual \space test \space suite}$$
 
 ## Regression test suite
 
@@ -16,39 +15,33 @@ There is a regression test suite exists for the plugin. To mark the consistency 
 2. Click **New** -> **Dataset**
 3. Input desired valid parameters into a data set allocation window and click OK.
 4. Create datasets of each of the formats:
-```diff
-F
-FB
-V
-VA
-VB
-- U
-```
 
+   * F
+   * FB
+   * V
+   * VA
+   * VB
+   * $${\color{orange} U }$$
 
-```diff
-+ 5. Use dataset organizations: 
-+   - Partitioned (PO)
-+   - Sequential (PS)
-+   - Partitioned Extended (PO-E)
-+   - Dataset parameters
-+   - Allocation unit = 80
-+   - Primary allocation = 10
-+   - Secondary allocation =1
-+   - Directory = 1
-+   - LRECL= 3200 if Format is "F" else  80
-+   - Block size = 3200
-+   - Average block Length = 0
-```
+5. $${\color{green}Use \space dataset \space organizations:}$$
+   - $${\color{green}Partitioned \space (PO)}$$
+   - $${\color{green}Sequential \space (PS)}$$
+   - $${\color{green}Partitioned \space Extended \space (PO-E)}$$
+   - $${\color{green}Dataset \space parameters}$$
+   - $${\color{green}Allocation \space unit \space = \space 80}$$
+   - $${\color{green}Primary \space allocation \space = \space 10}$$
+   - $${\color{green}Secondary \space allocation \space = \space 1}$$
+   - $${\color{green}Directory \space = \space 1}$$
+   - $${\color{green}LRECL \space = \space 3200 \space if \space Format \space is \space "F" \space else \space 80}$$
+   - $${\color{green}Block \space size \space = \space 3200}$$
+   - $${\color{green}Average \space block \space Length \space = \space 0}$$
 
 ### Allocating data sets with invalid parameters
 
 1. Check all fields interface validation:
 
    * Try to input invalid data set name
-```diff
--   * Try to input text or special chars into numeric fields
-```
+   * $${\color{orange}Try \space to \space input \space text \space or \space special \space chars \space into \space numeric \space fields}$$
 
 2. Try to create data set with invalid combination of parameters (fill several different here):
 
@@ -57,27 +50,26 @@ VB
    3) Record format: F Record length: 80 Block size: 1
    4) Record format: VB Record length: 2 Block size: 1
 
-```diff
-- 3. Try to create data set with invalid combination and valid dataset and member name of parameters (fill several different here).
-- 
--    1) preset: custom dataset, Record format: V Record length: 1 
--    2) preset: sequential dataset, Record format: V Record length: 1 
--    3) preset: PDS dataset, Record format: V Record length: 1 
--    4) preset: PDS with empty member dataset, Record format: V Record length: 1
--    5) preset: PDS with sample JCL member dataset, Record format: V Record length: 1
 
-+ 4. Check next field config:
-+ 
-+ | # | DSN| Org | Prim Alloc | Sec Alloc | Dir | RecFM | LRECL | Blksz | Avg Blk Len |
-+ | - | - | - | - | - | - | - | - | - | - |
-+ | 1 | A23456789.A | PO | TRK | 10 | 1 | 1 | FB | 80 | 3200 | 0 |
-+ | 2 | A23.A23 | PO | TRK | -2 | 0 | 1 | FB | 80 | 3200 | 0 |
-+ | 3 | A23.A23 | PO | TRK | 10 | 0 | 0 | FB | 80 | 3200 | 0 |
-+ | 4 | A23.A23 | PO | TRK | 10 | 0 | 1 | FB | 0 | 3200 | 0 |
-+ | 5 | A23.A23 | PO | TRK | 10 | -10 | 1 | FB | 80 | 3200 | 0 |
-+ | 6 | A23.A23 | PO | TRK | 10 | 0 | 1 | FB | 80 | -1 | 0 |
-+ | 7 | A23.A23 | PO | TRK | 10 | 0 | 1 | FB | 80 | 3200 | -1 |
-```
+3. $${\color{orange}Try \space to \space create \space data \space set \space with \space invalid \space combination \space and \space valid \space dataset \space and \space member \space name \space of \space parameters \space (fill \space several \space different \space here).}$$
+
+   1) $${\color{orange}preset: \space custom \space dataset, \space Record \space format: \space V \space Record \space length: \space 1}$$
+   2) $${\color{orange}preset: \space sequential \space dataset, \space Record \space format: \space V \space Record \space length: \space 1}$$
+   3) $${\color{orange}preset: \space PDS \space dataset, \space Record \space format: \space V \space Record \space length: \space 1}$$
+   4) $${\color{orange}preset: \space PDS \space with \space empty \space member \space dataset, \space Record \space format: \space V \space Record \space length: \space 1}$$
+   5) $${\color{orange}preset: \space PDS \space with \space sample \space JCL \space member \space dataset, \space Record \space format: \space V \space Record \space length: \space 1}$$
+
+4. $${\color{green}Check \space next \space field \space config:}$$
+
+| $${\color{green}\\#}$$ | $${\color{green}DSN}$$ | $${\color{green}Org}$$ | $${\color{green}Prim \space Alloc}$$ | $${\color{green}Sec \space Alloc}$$ | $${\color{green}Dir}$$ | $${\color{green}RecFM}$$ | $${\color{green}LRECL}$$ | $${\color{green}Blksz}$$ | $${\color{green}Avg \space Blk \space Len}$$ |
+| - | - | - | - | - | - | - | - | - | - |
+| $${\color{green}1}$$ | $${\color{green}A23456789.A}$$ | $${\color{green}PO}$$ | $${\color{green}TRK}$$ | $${\color{green}10}$$ | $${\color{green}1}$$ | $${\color{green}1}$$ | $${\color{green}FB}$$ | $${\color{green}80}$$ | $${\color{green}3200}$$ | $${\color{green}0}$$ |
+| $${\color{green}2}$$ | $${\color{green}A23.A23}$$ | $${\color{green}PO}$$ | $${\color{green}TRK}$$ | $${\color{green}-2}$$ | $${\color{green}0}$$ | $${\color{green}1}$$ | $${\color{green}FB}$$ | $${\color{green}80}$$ | $${\color{green}3200}$$ | $${\color{green}0}$$ |
+| $${\color{green}3}$$ | $${\color{green}A23.A23}$$ | $${\color{green}PO}$$ | $${\color{green}TRK}$$ | $${\color{green}10}$$ | $${\color{green}0}$$ | $${\color{green}0}$$ | $${\color{green}FB}$$ | $${\color{green}80}$$ | $${\color{green}3200}$$ | $${\color{green}0}$$ |
+| $${\color{green}4}$$ | $${\color{green}A23.A23}$$ | $${\color{green}PO}$$ | $${\color{green}TRK}$$ | $${\color{green}10}$$ | $${\color{green}0}$$ | $${\color{green}1}$$ | $${\color{green}FB}$$ | $${\color{green}0}$$ | $${\color{green}3200}$$ | $${\color{green}0}$$ |
+| $${\color{green}5}$$ | $${\color{green}A23.A23}$$ | $${\color{green}PO}$$ | $${\color{green}TRK}$$ | $${\color{green}10}$$ | $${\color{green}-10}$$ | $${\color{green}1}$$ | $${\color{green}FB}$$ | $${\color{green}80}$$ | $${\color{green}3200}$$ | $${\color{green}0}$$ |
+| $${\color{green}6}$$ | $${\color{green}A23.A23}$$ | $${\color{green}PO}$$ | $${\color{green}TRK}$$ | $${\color{green}10}$$ | $${\color{green}0}$$ | $${\color{green}1}$$ | $${\color{green}FB}$$ | $${\color{green}80}$$ | $${\color{green}-1}$$ | $${\color{green}0}$$ |
+| $${\color{green}7}$$ | $${\color{green}A23.A23}$$ | $${\color{green}PO}$$ | $${\color{green}TRK}$$ | $${\color{green}10}$$ | $${\color{green}0}$$ | $${\color{green}1}$$ | $${\color{green}FB}$$ | $${\color{green}80}$$ | $${\color{green}3200}$$ | $${\color{green}-1}$$ |
 
 ## Consistency tracking
 
