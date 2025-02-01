@@ -111,8 +111,8 @@ There is a regression test suite exists for the plugin. To mark the consistency 
 15. $${\color{orange}Repeat \space steps \space 7-12 \space for \space PDS.}$$
 16. $${\color{orange}Repeat \space steps \space 1-14 \space for \space CUT.}$$
 17. $${\color{orange}Repeat \space steps \space 1-15 \space for \space multiple \space files.}$$
-18. $${\color{orange}Repeat}$$ \space 2 \space for \space local \space file \space and \space select \space Decide \space for \space Each \space -> \space Use \space new \space name
-19. $${\color{orange}Do \space copy \space non \space pds \space dataset \space to \space dataset \space with \space member \space name \space same \space to \space non \space pds \space (dataset \space ZOSMFAD.TEST \space and \space member \space name \space TEST). \space then \space select \space "Decide \space for \space Each \space -> \space use \space new \space name"}$$
+18. $${\color{orange}Repeat \space 2 \space for \space local \space file \space and \space choose \space Decide \space for \space Each \space -> \space Use \space new \space name}$$
+19. $${\color{orange}Do \space copy \space non \space pds \space dataset \space to \space dataset \space with \space member \space name \space same \space to \space non \space pds \space (dataset \space ZOSMFAD.TEST \space and \space member \space name \space TEST). \space then \space choose \space "Decide \space for \space Each \space -> \space use \space new \space name"}$$
 20. $${\color{orange}Repeat \space steps \space 1-16 \space in \space cross-system \space case}$$
 
 ## Consistency tracking
@@ -122,4 +122,4 @@ To track the consistency of the test suite, the next list is used:
 - [ ] [Allocating data sets with invalid parameters](#Allocating-data-sets-with-invalid-parameters). Related issue: [#284](https://github.com/zowe/zowe-explorer-intellij/issues/284)
 - [ ] [Create member in partitioned data set](#Create-member-in-partitioned-data-set). Related issue: [#285](https://github.com/zowe/zowe-explorer-intellij/issues/285)
 - [ ] [Verify data sets and members properties](#Verify-data-sets-and-members-properties). Related issue: [#286](https://github.com/zowe/zowe-explorer-intellij/issues/286)
-- [ ] [Copy/Cut/Paste - Sequential, PDS, Member](#copycutpaste---sequential-pds-member). Related issue: [#287](https://github.com/zowe/zowe-explorer-intellij/issues/286)
+- [ ] [Copy/Cut/Paste - Sequential, PDS, Member](#copycutpaste---sequential-pds-member). Related issue: [#288](https://github.com/zowe/zowe-explorer-intellij/issues/288)
