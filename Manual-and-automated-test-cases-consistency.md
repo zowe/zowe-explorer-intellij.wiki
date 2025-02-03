@@ -115,6 +115,26 @@ There is a regression test suite exists for the plugin. To mark the consistency 
 19. $${\color{orange}Do \space copy \space non \space pds \space dataset \space to \space dataset \space with \space member \space name \space same \space to \space non \space pds \space (dataset \space ZOSMFAD.TEST \space and \space member \space name \space TEST). \space then \space choose \space "Decide \space for \space Each \space -> \space use \space new \space name"}$$
 20. $${\color{orange}Repeat \space steps \space 1-16 \space in \space cross-system \space case}$$
 
+### Drag&Drop - Sequential, PDS, Member
+
+1. $${\color{orange}Drag \space a \space member \space to \space another \space dataset. \space Click \space Yes.}$$
+2. $${\color{orange}Drag \space a \space member \space to \space another \space dataset. \space Click \space No \space (or \space close \space the \space window).}$$
+3. $${\color{orange}Drag \space a \space member \space to \space the \space dataset \space that \space already \space has \space a \space member \space with \space the \space same \space name. \space Click \space Yes \space -> \space Skip \space for \space All.}$$
+4. $${\color{orange}Drag \space a \space member \space to \space the \space dataset \space that \space already \space has \space a \space member \space with \space the \space same \space name. \space Click \space Yes \space -> \space Overwrite \space for \space All.}$$
+5. $${\color{orange}Drag \space a \space member \space to \space the \space dataset \space that \space already \space has \space a \space member \space with \space the \space same \space name. \space Click \space Yes \space -> \space Decide \space for \space Each \space -> \space Skip.}$$
+6. $${\color{orange}Drag \space a \space member \space to \space the \space dataset \space that \space already \space has \space a \space member \space with \space the \space same \space name. \space Click \space Yes \space -> \space Decide \space for \space Each \space -> \space Overwrite.}$$
+7. $${\color{orange}Drag \space a \space member \space to \space the \space dataset \space that \space already \space has \space a \space member \space with \space the \space same \space name. \space Click \space Yes \space -> \space Decide \space for \space Each \space -> \space Use \space new \space name.}$$
+8. $${\color{orange}Drag \space a \space member \space to \space the \space USS \space folder. \space Click \space Yes.}$$
+9. $${\color{orange}Drag \space a \space member \space to \space the \space USS \space folder. \space Click \space No \space (or \space close \space the \space window).}$$
+10. $${\color{orange}Drag \space a \space member \space to \space the \space USS \space folder \space that \space already \space has \space a \space file \space with \space the \space same \space name. \space Click \space Yes \space -> \space Skip \space for \space All.}$$
+11. $${\color{orange}Drag \space a \space member \space to \space the \space USS \space folder \space that \space already \space has \space a \space file \space with \space the \space same \space name. \space Click \space Yes \space -> \space Overwrite \space for \space All.}$$
+12. $${\color{orange}Drag \space a \space member \space to \space the \space USS \space folder \space that \space already \space has \space a \space file \space with \space the \space same \space name. \space Click \space Yes \space -> \space Decide \space for \space Each \space -> \space Skip.}$$
+13. $${\color{orange}Drag \space a \space member \space to \space the \space USS \space folder \space that \space already \space has \space a \space file \space with \space the \space same \space name. \space Click \space Yes \space -> \space Decide \space for \space Each \space -> \space Overwrite.}$$
+14. $${\color{orange}Drag \space a \space member \space to \space the \space USS \space folder \space that \space already \space has \space a \space file \space with \space the \space same \space name. \space Click \space Yes \space -> \space Decide \space for \space Each \space -> \space Use \space new \space name.}$$
+15. $${\color{orange}Repeat \space steps \space 1-14 \space for \space sequential \space dataset.}$$
+16. $${\color{orange}Repeat \space steps \space 8-14 \space for \space PDS.}$$
+17. $${\color{orange}Repeat \space steps \space 1-16 \space for \space multiple \space files.}$$
+
 ## Consistency tracking
 
 To track the consistency of the test suite, the next list is used:
@@ -123,3 +143,4 @@ To track the consistency of the test suite, the next list is used:
 - [ ] [Create member in partitioned data set](#Create-member-in-partitioned-data-set). Related issue: [#285](https://github.com/zowe/zowe-explorer-intellij/issues/285)
 - [ ] [Verify data sets and members properties](#Verify-data-sets-and-members-properties). Related issue: [#286](https://github.com/zowe/zowe-explorer-intellij/issues/286)
 - [ ] [Copy/Cut/Paste - Sequential, PDS, Member](#copycutpaste---sequential-pds-member). Related issue: [#288](https://github.com/zowe/zowe-explorer-intellij/issues/288)
+- [ ] [Drag&Drop - Sequential, PDS, Member](#dragdrop---sequential-pds-member). Related issue:
