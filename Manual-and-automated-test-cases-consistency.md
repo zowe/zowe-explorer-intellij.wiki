@@ -135,6 +135,14 @@ There is a regression test suite exists for the plugin. To mark the consistency 
 16. $${\color{orange}Repeat \space steps \space 8-14 \space for \space PDS.}$$
 17. $${\color{orange}Repeat \space steps \space 1-16 \space for \space multiple \space files.}$$
 
+### Files Explorer - Sorting
+
+$${\color{orange}Check \space sorting \space by:}$$
+  - $${\color{orange}name}$$
+  - $${\color{orange}modification \space date}$$
+  - $${\color{orange}type}$$
+$${\color{orange}When \space sorting, \space the \space loading \space element \space is \space displayed \space instead \space of \space the \space data.}$$
+
 ## Consistency tracking
 
 To track the consistency of the test suite, the next list is used:
@@ -144,3 +152,4 @@ To track the consistency of the test suite, the next list is used:
 - [ ] [Verify data sets and members properties](#Verify-data-sets-and-members-properties). Related issue: [#286](https://github.com/zowe/zowe-explorer-intellij/issues/286)
 - [ ] [Copy/Cut/Paste - Sequential, PDS, Member](#copycutpaste---sequential-pds-member). Related issue: [#288](https://github.com/zowe/zowe-explorer-intellij/issues/288)
 - [ ] [Drag&Drop - Sequential, PDS, Member](#dragdrop---sequential-pds-member). Related issue: [#297](https://github.com/zowe/zowe-explorer-intellij/issues/297)
+- [ ] [Files Explorer - Sorting](#files-explorer---sorting). Related issue: [#298](https://github.com/zowe/zowe-explorer-intellij/issues/298)
