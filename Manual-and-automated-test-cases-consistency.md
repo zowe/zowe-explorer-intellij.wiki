@@ -137,11 +137,11 @@ There is a regression test suite exists for the plugin. To mark the consistency 
 
 ### Files Explorer - Sorting
 
-$${\color{orange}Check \space sorting \space by:}$$
+1. $${\color{orange}Check \space sorting \space by:}$$
   - $${\color{orange}name}$$
   - $${\color{orange}modification \space date}$$
   - $${\color{orange}type}$$
-$${\color{orange}When \space sorting, \space the \space loading \space element \space is \space displayed \space instead \space of \space the \space data.}$$
+2. $${\color{orange}When \space sorting, \space the \space loading \space element \space is \space displayed \space instead \space of \space the \space data.}$$
 
 ## Consistency tracking
 
