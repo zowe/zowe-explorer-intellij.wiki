@@ -143,4 +143,4 @@ To track the consistency of the test suite, the next list is used:
 - [ ] [Create member in partitioned data set](#Create-member-in-partitioned-data-set). Related issue: [#285](https://github.com/zowe/zowe-explorer-intellij/issues/285)
 - [ ] [Verify data sets and members properties](#Verify-data-sets-and-members-properties). Related issue: [#286](https://github.com/zowe/zowe-explorer-intellij/issues/286)
 - [ ] [Copy/Cut/Paste - Sequential, PDS, Member](#copycutpaste---sequential-pds-member). Related issue: [#288](https://github.com/zowe/zowe-explorer-intellij/issues/288)
-- [ ] [Drag&Drop - Sequential, PDS, Member](#dragdrop---sequential-pds-member). Related issue:
+- [ ] [Drag&Drop - Sequential, PDS, Member](#dragdrop---sequential-pds-member). Related issue: [#297](https://github.com/zowe/zowe-explorer-intellij/issues/297)
