@@ -163,6 +163,13 @@ There is a regression test suite exists for the plugin. To mark the consistency 
 3. $${\color{orange}Do \space copy \space / \space cut \space member \space / \space USS \space file \space / \space local \space file \space to \space a \space PDS \space dataset}$$
 4. $${\color{orange}Do \space copy \space / \space cut \space member \space / \space USS \space file \space / \space local \space file \space to \space a \space PDS/E \space dataset}$$
 
+### Validation of input into fields for dataset allocation
+
+1. $${\color{orange}For \space numeric \space fields, \space check \space messages \space for:}$$
+   - $${\color{orange}values \space outside \space the \space int \space range}$$
+   - $${\color{orange}check \space messages \space for \space non-numeric \space values}$$
+2. $${\color{orange}Enter \space the \space correct \space dataset \space names. \space with \space excess \space length, \space starting \space with \space numbers, \space with \space special \space characters}$$
+
 ## Consistency tracking
 
 To track the consistency of the test suite, the next list is used:
@@ -176,3 +183,4 @@ To track the consistency of the test suite, the next list is used:
 - [ ] [Open datasets and members for view](#open-datasets-and-members-for-view). Related issue: [#299](https://github.com/zowe/zowe-explorer-intellij/issues/299)
 - [ ] [Open datasets and members for edit](#open-datasets-and-members-for-edit). Related issue: [#300](https://github.com/zowe/zowe-explorer-intellij/issues/300)
 - [ ] [Copy/Cut/Paste - PDS/PDSE](#copycutpaste---pdspdse). Related issue: [#301](https://github.com/zowe/zowe-explorer-intellij/issues/301)
+- [ ] [Validation of input into fields for dataset allocation](#validation-of-input-into-fields-for-dataset-allocation). Related issue: [#302](https://github.com/zowe/zowe-explorer-intellij/issues/302)
