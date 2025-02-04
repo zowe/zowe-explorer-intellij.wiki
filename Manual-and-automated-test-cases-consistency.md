@@ -170,6 +170,17 @@ There is a regression test suite exists for the plugin. To mark the consistency 
    - $${\color{orange}check \space messages \space for \space non-numeric \space values}$$
 2. $${\color{orange}Enter \space the \space correct \space dataset \space names. \space with \space excess \space length, \space starting \space with \space numbers, \space with \space special \space characters}$$
 
+### Validation of interrupt messages
+
+1. $${\color{orange}Interrupt \space actions \space under \space dataset:}$$
+   - $${\color{orange}allocate \space like}$$
+   - $${\color{orange}migrate}$$
+   - $${\color{orange}rename}$$
+   - $${\color{orange}delete}$$
+   - $${\color{orange}submit}$$
+2. $${\color{orange}Interrupt \space creating \space a \space new \space tso \space connection}$$
+3. $${\color{orange}Interrupt \space creating \space during \space a \space check \space of \space a \space new \space connection}$$
+
 ## Consistency tracking
 
 To track the consistency of the test suite, the next list is used:
@@ -184,3 +195,4 @@ To track the consistency of the test suite, the next list is used:
 - [ ] [Open datasets and members for edit](#open-datasets-and-members-for-edit). Related issue: [#300](https://github.com/zowe/zowe-explorer-intellij/issues/300)
 - [ ] [Copy/Cut/Paste - PDS/PDSE](#copycutpaste---pdspdse). Related issue: [#301](https://github.com/zowe/zowe-explorer-intellij/issues/301)
 - [ ] [Validation of input into fields for dataset allocation](#validation-of-input-into-fields-for-dataset-allocation). Related issue: [#302](https://github.com/zowe/zowe-explorer-intellij/issues/302)
+- [ ] [Validation of interrupt messages](#validation-of-interrupt-messages). Related issue: [#303](https://github.com/zowe/zowe-explorer-intellij/issues/303)
