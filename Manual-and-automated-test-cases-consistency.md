@@ -156,6 +156,13 @@ There is a regression test suite exists for the plugin. To mark the consistency 
 2. $${\color{orange}Edit \space member \space of \space partitioned \space data \space set}$$
 3. $${\color{orange}Edit \space two \space members \space with \space the \space same \space name \space and \space close}$$
 
+### Copy/Cut/Paste - PDS/PDSE
+
+1. $${\color{orange}Copy \space member \space / \space USS \space file \space / \space local \space file \space to \space a \space PDS \space dataset}$$
+2. $${\color{orange}Copy \space member \space / \space USS \space file \space / \space local \space file \space to \space a \space PDS/E \space dataset}$$
+3. $${\color{orange}Do \space copy \space / \space cut \space member \space / \space USS \space file \space / \space local \space file \space to \space a \space PDS \space dataset}$$
+4. $${\color{orange}Do \space copy \space / \space cut \space member \space / \space USS \space file \space / \space local \space file \space to \space a \space PDS/E \space dataset}$$
+
 ## Consistency tracking
 
 To track the consistency of the test suite, the next list is used:
@@ -168,3 +175,4 @@ To track the consistency of the test suite, the next list is used:
 - [ ] [Files Explorer - Sorting](#files-explorer---sorting). Related issue: [#298](https://github.com/zowe/zowe-explorer-intellij/issues/298)
 - [ ] [Open datasets and members for view](#open-datasets-and-members-for-view). Related issue: [#299](https://github.com/zowe/zowe-explorer-intellij/issues/299)
 - [ ] [Open datasets and members for edit](#open-datasets-and-members-for-edit). Related issue: [#300](https://github.com/zowe/zowe-explorer-intellij/issues/300)
+- [ ] [Copy/Cut/Paste - PDS/PDSE](#copycutpaste---pdspdse). Related issue: [#301](https://github.com/zowe/zowe-explorer-intellij/issues/301)
