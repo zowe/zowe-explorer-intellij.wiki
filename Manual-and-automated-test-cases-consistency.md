@@ -181,6 +181,14 @@ There is a regression test suite exists for the plugin. To mark the consistency 
 2. $${\color{orange}Interrupt \space creating \space a \space new \space tso \space connection}$$
 3. $${\color{orange}Interrupt \space creating \space during \space a \space check \space of \space a \space new \space connection}$$
 
+### TSO console
+
+1. $${\color{orange}Create \space a \space TSO \space Session}$$
+2. $${\color{orange}Open \space a \space TSO \space Console}$$
+3. $${\color{orange}Enter \space TSO \space commands: \space Allocate, \space Delete, \space Rename}$$
+4. $${\color{orange}Click \space Cancel \space command \space (PA1)}$$
+5. $${\color{orange}Submit \space pull \space and \space sleep \space Rexx \space scripts}$$
+
 ## Consistency tracking
 
 To track the consistency of the test suite, the next list is used:
@@ -196,3 +204,4 @@ To track the consistency of the test suite, the next list is used:
 - [ ] [Copy/Cut/Paste - PDS/PDSE](#copycutpaste---pdspdse). Related issue: [#301](https://github.com/zowe/zowe-explorer-intellij/issues/301)
 - [ ] [Validation of input into fields for dataset allocation](#validation-of-input-into-fields-for-dataset-allocation). Related issue: [#302](https://github.com/zowe/zowe-explorer-intellij/issues/302)
 - [ ] [Validation of interrupt messages](#validation-of-interrupt-messages). Related issue: [#303](https://github.com/zowe/zowe-explorer-intellij/issues/303)
+- [ ] [TSO console](#tso-console). Related issue: [#304](https://github.com/zowe/zowe-explorer-intellij/issues/304)
