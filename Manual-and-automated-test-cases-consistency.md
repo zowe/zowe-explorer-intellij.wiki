@@ -4,7 +4,7 @@ This page provides a description of a regression test suite for the plugin
 
 There is a regression test suite exists for the plugin. To mark the consistency between manual and automated regression test cases, some indications are applied:
 
-* $${\color{orange} this \space text \space means \space that \space the \space steps \space are \space present \space in \space manual \space test \space suite \space and \space are \space missing \space in \space automated \space test \space suite}$$
+* $${\color{orange}\textsf{ this\ text\ means\ that\ the\ steps\ are\ present\ in\ manual\ test\ suite\ and\ are\ missing\ in\ automated\ test\ suite}}$$
 
 ## Regression test suite
 
@@ -20,7 +20,7 @@ There is a regression test suite exists for the plugin. To mark the consistency 
    * V
    * VA
    * VB
-   * $${\color{orange} U }$$
+   * $${\color{orange}\textsf{U}}$$
 
 5. Use dataset organizations:
    - Partitioned (PO)
@@ -40,7 +40,7 @@ There is a regression test suite exists for the plugin. To mark the consistency 
 1. Check all fields interface validation:
 
    * Try to input invalid data set name
-   * $${\color{orange}Try \space to \space input \space text \space or \space special \space chars \space into \space numeric \space fields}$$
+   * $${\color{orange}\textsf{Try\ to\ input\ text\ or\ special\ chars\ into\ numeric\ fields}}$$
 
 2. Try to create data set with invalid combination of parameters (fill several different here):
 
@@ -50,13 +50,13 @@ There is a regression test suite exists for the plugin. To mark the consistency 
    4) Record format: VB Record length: 2 Block size: 1
 
 
-3. $${\color{orange}Try \space to \space create \space data \space set \space with \space invalid \space combination \space and \space valid \space dataset \space and \space member \space name \space of \space parameters \space (fill \space several \space different \space here).}$$
+3. $${\color{orange}\textsf{Try\ to\ create\ data\ set\ with\ invalid\ combination\ and\ valid\ dataset\ and\ member\ name\ of\ parameters\ (fill\ several\ different\ here).}}$$
 
-   1) $${\color{orange}preset: \space custom \space dataset, \space Record \space format: \space V \space Record \space length: \space 1}$$
-   2) $${\color{orange}preset: \space sequential \space dataset, \space Record \space format: \space V \space Record \space length: \space 1}$$
-   3) $${\color{orange}preset: \space PDS \space dataset, \space Record \space format: \space V \space Record \space length: \space 1}$$
-   4) $${\color{orange}preset: \space PDS \space with \space empty \space member \space dataset, \space Record \space format: \space V \space Record \space length: \space 1}$$
-   5) $${\color{orange}preset: \space PDS \space with \space sample \space JCL \space member \space dataset, \space Record \space format: \space V \space Record \space length: \space 1}$$
+   1) $${\color{orange}\textsf{preset:\ custom\ dataset,\ Record\ format:\ V\ Record\ length:\ 1}}$$
+   2) $${\color{orange}\textsf{preset:\ sequential\ dataset,\ Record\ format:\ V\ Record\ length:\ 1}}$$
+   3) $${\color{orange}\textsf{preset:\ PDS\ dataset,\ Record\ format:\ V\ Record\ length:\ 1}}$$
+   4) $${\color{orange}\textsf{preset:\ PDS\ with\ empty\ member\ dataset,\ Record\ format:\ V\ Record\ length:\ 1}}$$
+   5) $${\color{orange}\textsf{preset:\ PDS\ with\ sample\ JCL\ member\ dataset,\ Record\ format:\ V\ Record\ length:\ 1}}$$
 
 4. Check next field config:
 
@@ -72,12 +72,12 @@ There is a regression test suite exists for the plugin. To mark the consistency 
 
 ### Create member in partitioned data set
 
-1. $${\color{orange}Click \space with \space the \space right \space mouse \space button \space on \space any \space library \space type \space data \space set. \space Click \space New \space -> \space Member. \space Enter \space the \space new \space member \space name \space and \space click \space ok.}$$
-2. $${\color{orange}Try \space to \space create \space members \space with \space invalid \space names \space (too \space long, \space start \space with \space digit, \space contain \space incorrect \space chars).}$$
+1. $${\color{orange}\textsf{Click\ with\ the\ right\ mouse\ button\ on\ any\ library\ type\ data\ set.\ Click\ New\ ->\ Member.\ Enter\ the\ new\ member\ name\ and\ click\ ok.}}$$
+2. $${\color{orange}\textsf{Try\ to\ create\ members\ with\ invalid\ names\ (too\ long,\ start\ with\ digit,\ contain\ incorrect\ chars).}}$$
 
 ### Verify data sets and members properties
 
-1. $${\color{orange}Right \space click \space on \space dataset \space -> \space Properties}$$
+1. $${\color{orange}\textsf{Right\ click\ on\ dataset\ ->\ Properties}}$$
 2. Create:
    1. Dataset:
       - DsOrg: PS, Alloc unit: TRK, RECFM: VB, LRECL: 255
@@ -94,100 +94,157 @@ There is a regression test suite exists for the plugin. To mark the consistency 
 
 ### Copy/Cut/Paste - Sequential, PDS, Member
 
-1. $${\color{orange}Right \space click \space on \space the \space member \space -> \space Click \space copy \space (or \space Choose \space member \space -> \space Click \space CTRL \space + \space C)}$$
-2. $${\color{orange}Right \space click \space on \space the \space another \space dataset \space -> \space Click \space paste \space (or  \space Choose \space another \space dataset \space -> \space Click \space CTRL \space + \space V).}$$
-3. $${\color{orange}Repeat \space step \space 1 \space by \space copying \space to \space the \space dataset \space that \space already \space has \space a \space member \space with \space the \space same \space name. \space Click \space Skip \space for \space All.}$$
-4. $${\color{orange}Repeat \space step \space 1 \space by \space copying \space to \space the \space dataset \space that \space already \space has \space a \space member \space with \space the \space same \space name. \space Click \space Overwrite \space for \space All.}$$
-5. $${\color{orange}Repeat \space step \space 1 \space by \space copying \space to \space the \space dataset \space that \space already \space has \space a \space member \space with \space the \space same \space name. \space Click \space Decide \space for \space Each \space -> \space Skip.}$$
-6. $${\color{orange}Repeat \space step \space 1 \space by \space copying \space to \space the \space dataset \space that \space already \space has \space a \space member \space with \space the \space same \space name. \space Click \space Decide \space for \space Each \space -> \space Overwrite.}$$
-7. $${\color{orange}Repeat \space step \space 1 \space by \space copying \space to \space the \space dataset \space that \space already \space has \space a \space member \space with \space the \space same \space name. \space Click \space Decide \space for \space Each \space -> \space Use \space new \space name.}$$
-8. $${\color{orange}Repeat \space step \space 1 \space by \space copying \space to \space the \space USS \space folder.}$$
-9. $${\color{orange}Repeat \space step \space 1 \space by \space copying \space to \space the \space USS \space folder \space that \space already \space has \space a \space file \space with \space the \space same \space name. \space Click \space Skip \space for \space All.}$$
-10. $${\color{orange}Repeat \space step \space 1 \space by \space copying \space to \space the \space USS \space folder \space that \space already \space has \space a \space file \space with \space the \space same \space name. \space Click \space Overwrite \space for \space All.}$$
-11. $${\color{orange}Repeat \space step \space 1 \space by \space copying \space to \space the \space USS \space folder \space that \space already \space has \space a \space file \space with \space the \space same \space name. \space Click \space Decide \space for \space Each \space -> \space Skip.}$$
-12. $${\color{orange}Repeat \space step \space 1 \space by \space copying \space to \space the \space USS \space folder \space that \space already \space has \space a \space file \space with \space the \space same \space name. \space Click \space Decide \space for \space Each \space -> \space Overwrite.}$$
-13. $${\color{orange}Repeat \space step \space 1 \space by \space copying \space to \space the \space USS \space folder \space that \space already \space has \space a \space file \space with \space the \space same \space name. \space Click \space Decide \space for \space Each \space -> \space Use \space new \space name.}$$
-14. $${\color{orange}Repeat \space steps \space 1-12 \space for \space sequential \space dataset.}$$
-15. $${\color{orange}Repeat \space steps \space 7-12 \space for \space PDS.}$$
-16. $${\color{orange}Repeat \space steps \space 1-14 \space for \space CUT.}$$
-17. $${\color{orange}Repeat \space steps \space 1-15 \space for \space multiple \space files.}$$
-18. $${\color{orange}Repeat \space 2 \space for \space local \space file \space and \space choose \space Decide \space for \space Each \space -> \space Use \space new \space name}$$
-19. $${\color{orange}Do \space copy \space non \space pds \space dataset \space to \space dataset \space with \space member \space name \space same \space to \space non \space pds \space (dataset \space ZOSMFAD.TEST \space and \space member \space name \space TEST). \space then \space choose \space "Decide \space for \space Each \space -> \space use \space new \space name"}$$
-20. $${\color{orange}Repeat \space steps \space 1-16 \space in \space cross-system \space case}$$
+1. $${\color{orange}\textsf{Right\ click\ on\ the\ member\ ->\ Click\ copy\ (or\ Choose\ member\ ->\ Click\ CTRL\ +\ C)}}$$
+2. $${\color{orange}\textsf{Right\ click\ on\ the\ another\ dataset\ ->\ Click\ paste\ (or \ Choose\ another\ dataset\ ->\ Click\ CTRL\ +\ V).}}$$
+3. $${\color{orange}\textsf{Repeat\ step\ 1\ by\ copying\ to\ the\ dataset\ that\ already\ has\ a\ member\ with\ the\ same\ name.\ Click\ Skip\ for\ All.}}$$
+4. $${\color{orange}\textsf{Repeat\ step\ 1\ by\ copying\ to\ the\ dataset\ that\ already\ has\ a\ member\ with\ the\ same\ name.\ Click\ Overwrite\ for\ All.}}$$
+5. $${\color{orange}\textsf{Repeat\ step\ 1\ by\ copying\ to\ the\ dataset\ that\ already\ has\ a\ member\ with\ the\ same\ name.\ Click\ Decide\ for\ Each\ ->\ Skip.}}$$
+6. $${\color{orange}\textsf{Repeat\ step\ 1\ by\ copying\ to\ the\ dataset\ that\ already\ has\ a\ member\ with\ the\ same\ name.\ Click\ Decide\ for\ Each\ ->\ Overwrite.}}$$
+7. $${\color{orange}\textsf{Repeat\ step\ 1\ by\ copying\ to\ the\ dataset\ that\ already\ has\ a\ member\ with\ the\ same\ name.\ Click\ Decide\ for\ Each\ ->\ Use\ new\ name.}}$$
+8. $${\color{orange}\textsf{Repeat\ step\ 1\ by\ copying\ to\ the\ USS\ folder.}}$$
+9. $${\color{orange}\textsf{Repeat\ step\ 1\ by\ copying\ to\ the\ USS\ folder\ that\ already\ has\ a\ file\ with\ the\ same\ name.\ Click\ Skip\ for\ All.}}$$
+10. $${\color{orange}\textsf{Repeat\ step\ 1\ by\ copying\ to\ the\ USS\ folder\ that\ already\ has\ a\ file\ with\ the\ same\ name.\ Click\ Overwrite\ for\ All.}}$$
+11. $${\color{orange}\textsf{Repeat\ step\ 1\ by\ copying\ to\ the\ USS\ folder\ that\ already\ has\ a\ file\ with\ the\ same\ name.\ Click\ Decide\ for\ Each\ ->\ Skip.}}$$
+12. $${\color{orange}\textsf{Repeat\ step\ 1\ by\ copying\ to\ the\ USS\ folder\ that\ already\ has\ a\ file\ with\ the\ same\ name.\ Click\ Decide\ for\ Each\ ->\ Overwrite.}}$$
+13. $${\color{orange}\textsf{Repeat\ step\ 1\ by\ copying\ to\ the\ USS\ folder\ that\ already\ has\ a\ file\ with\ the\ same\ name.\ Click\ Decide\ for\ Each\ ->\ Use\ new\ name.}}$$
+14. $${\color{orange}\textsf{Repeat\ steps\ 1-12\ for\ sequential\ dataset.}}$$
+15. $${\color{orange}\textsf{Repeat\ steps\ 7-12\ for\ PDS.}}$$
+16. $${\color{orange}\textsf{Repeat\ steps\ 1-14\ for\ CUT.}}$$
+17. $${\color{orange}\textsf{Repeat\ steps\ 1-15\ for\ multiple\ files.}}$$
+18. $${\color{orange}\textsf{Repeat\ 2\ for\ local\ file\ and\ choose\ Decide\ for\ Each\ ->\ Use\ new\ name}}$$
+19. $${\color{orange}\textsf{Do\ copy\ non\ pds\ dataset\ to\ dataset\ with\ member\ name\ same\ to\ non\ pds\ (dataset\ ZOSMFAD.TEST\ and\ member\ name\ TEST).\ then\ choose\ "Decide\ for\ Each\ ->\ use\ new\ name"}}$$
+20. $${\color{orange}\textsf{Repeat\ steps\ 1-16\ in\ cross-system\ case}}$$
 
 ### Drag&Drop - Sequential, PDS, Member
 
-1. $${\color{orange}Drag \space a \space member \space to \space another \space dataset. \space Click \space Yes.}$$
-2. $${\color{orange}Drag \space a \space member \space to \space another \space dataset. \space Click \space No \space (or \space close \space the \space window).}$$
-3. $${\color{orange}Drag \space a \space member \space to \space the \space dataset \space that \space already \space has \space a \space member \space with \space the \space same \space name. \space Click \space Yes \space -> \space Skip \space for \space All.}$$
-4. $${\color{orange}Drag \space a \space member \space to \space the \space dataset \space that \space already \space has \space a \space member \space with \space the \space same \space name. \space Click \space Yes \space -> \space Overwrite \space for \space All.}$$
-5. $${\color{orange}Drag \space a \space member \space to \space the \space dataset \space that \space already \space has \space a \space member \space with \space the \space same \space name. \space Click \space Yes \space -> \space Decide \space for \space Each \space -> \space Skip.}$$
-6. $${\color{orange}Drag \space a \space member \space to \space the \space dataset \space that \space already \space has \space a \space member \space with \space the \space same \space name. \space Click \space Yes \space -> \space Decide \space for \space Each \space -> \space Overwrite.}$$
-7. $${\color{orange}Drag \space a \space member \space to \space the \space dataset \space that \space already \space has \space a \space member \space with \space the \space same \space name. \space Click \space Yes \space -> \space Decide \space for \space Each \space -> \space Use \space new \space name.}$$
-8. $${\color{orange}Drag \space a \space member \space to \space the \space USS \space folder. \space Click \space Yes.}$$
-9. $${\color{orange}Drag \space a \space member \space to \space the \space USS \space folder. \space Click \space No \space (or \space close \space the \space window).}$$
-10. $${\color{orange}Drag \space a \space member \space to \space the \space USS \space folder \space that \space already \space has \space a \space file \space with \space the \space same \space name. \space Click \space Yes \space -> \space Skip \space for \space All.}$$
-11. $${\color{orange}Drag \space a \space member \space to \space the \space USS \space folder \space that \space already \space has \space a \space file \space with \space the \space same \space name. \space Click \space Yes \space -> \space Overwrite \space for \space All.}$$
-12. $${\color{orange}Drag \space a \space member \space to \space the \space USS \space folder \space that \space already \space has \space a \space file \space with \space the \space same \space name. \space Click \space Yes \space -> \space Decide \space for \space Each \space -> \space Skip.}$$
-13. $${\color{orange}Drag \space a \space member \space to \space the \space USS \space folder \space that \space already \space has \space a \space file \space with \space the \space same \space name. \space Click \space Yes \space -> \space Decide \space for \space Each \space -> \space Overwrite.}$$
-14. $${\color{orange}Drag \space a \space member \space to \space the \space USS \space folder \space that \space already \space has \space a \space file \space with \space the \space same \space name. \space Click \space Yes \space -> \space Decide \space for \space Each \space -> \space Use \space new \space name.}$$
-15. $${\color{orange}Repeat \space steps \space 1-14 \space for \space sequential \space dataset.}$$
-16. $${\color{orange}Repeat \space steps \space 8-14 \space for \space PDS.}$$
-17. $${\color{orange}Repeat \space steps \space 1-16 \space for \space multiple \space files.}$$
+1. $${\color{orange}\textsf{Drag\ a\ member\ to\ another\ dataset.\ Click\ Yes.}}$$
+2. $${\color{orange}\textsf{Drag\ a\ member\ to\ another\ dataset.\ Click\ No\ (or\ close\ the\ window).}}$$
+3. $${\color{orange}\textsf{Drag\ a\ member\ to\ the\ dataset\ that\ already\ has\ a\ member\ with\ the\ same\ name.\ Click\ Yes\ ->\ Skip\ for\ All.}}$$
+4. $${\color{orange}\textsf{Drag\ a\ member\ to\ the\ dataset\ that\ already\ has\ a\ member\ with\ the\ same\ name.\ Click\ Yes\ ->\ Overwrite\ for\ All.}}$$
+5. $${\color{orange}\textsf{Drag\ a\ member\ to\ the\ dataset\ that\ already\ has\ a\ member\ with\ the\ same\ name.\ Click\ Yes\ ->\ Decide\ for\ Each\ ->\ Skip.}}$$
+6. $${\color{orange}\textsf{Drag\ a\ member\ to\ the\ dataset\ that\ already\ has\ a\ member\ with\ the\ same\ name.\ Click\ Yes\ ->\ Decide\ for\ Each\ ->\ Overwrite.}}$$
+7. $${\color{orange}\textsf{Drag\ a\ member\ to\ the\ dataset\ that\ already\ has\ a\ member\ with\ the\ same\ name.\ Click\ Yes\ ->\ Decide\ for\ Each\ ->\ Use\ new\ name.}}$$
+8. $${\color{orange}\textsf{Drag\ a\ member\ to\ the\ USS\ folder.\ Click\ Yes.}}$$
+9. $${\color{orange}\textsf{Drag\ a\ member\ to\ the\ USS\ folder.\ Click\ No\ (or\ close\ the\ window).}}$$
+10. $${\color{orange}\textsf{Drag\ a\ member\ to\ the\ USS\ folder\ that\ already\ has\ a\ file\ with\ the\ same\ name.\ Click\ Yes\ ->\ Skip\ for\ All.}}$$
+11. $${\color{orange}\textsf{Drag\ a\ member\ to\ the\ USS\ folder\ that\ already\ has\ a\ file\ with\ the\ same\ name.\ Click\ Yes\ ->\ Overwrite\ for\ All.}}$$
+12. $${\color{orange}\textsf{Drag\ a\ member\ to\ the\ USS\ folder\ that\ already\ has\ a\ file\ with\ the\ same\ name.\ Click\ Yes\ ->\ Decide\ for\ Each\ ->\ Skip.}}$$
+13. $${\color{orange}\textsf{Drag\ a\ member\ to\ the\ USS\ folder\ that\ already\ has\ a\ file\ with\ the\ same\ name.\ Click\ Yes\ ->\ Decide\ for\ Each\ ->\ Overwrite.}}$$
+14. $${\color{orange}\textsf{Drag\ a\ member\ to\ the\ USS\ folder\ that\ already\ has\ a\ file\ with\ the\ same\ name.\ Click\ Yes\ ->\ Decide\ for\ Each\ ->\ Use\ new\ name.}}$$
+15. $${\color{orange}\textsf{Repeat\ steps\ 1-14\ for\ sequential\ dataset.}}$$
+16. $${\color{orange}\textsf{Repeat\ steps\ 8-14\ for\ PDS.}}$$
+17. $${\color{orange}\textsf{Repeat\ steps\ 1-16\ for\ multiple\ files.}}$$
 
 ### Files Explorer - Sorting
 
-1. $${\color{orange}Check \space sorting \space by:}$$
-  - $${\color{orange}name}$$
-  - $${\color{orange}modification \space date}$$
-  - $${\color{orange}type}$$
-2. $${\color{orange}When \space sorting, \space the \space loading \space element \space is \space displayed \space instead \space of \space the \space data.}$$
+1. $${\color{orange}\textsf{Check\ sorting\ by:}}$$
+   - $${\color{orange}\textsf{name}}$$
+   - $${\color{orange}\textsf{modification\ date}}$$
+   - $${\color{orange}\textsf{type}}$$
+2. $${\color{orange}\textsf{When\ sorting,\ the\ loading\ element\ is\ displayed\ instead\ of\ the\ data.}}$$
 
 ### Open datasets and members for view
 
-1. $${\color{orange}Use \space previously \space created \space WS \space with \space valid \space mask}$$
-2. $${\color{orange}Open \space Sequental \space data \space set \space for \space view. \space Try \space to \space input \space something}$$
-3. $${\color{orange}Open \space member \space of \space partitioned \space data \space set. \space Input \space something}$$
-4. $${\color{orange}Try \space to \space open \space alias}$$
+1. $${\color{orange}\textsf{Use\ previously\ created\ WS\ with\ valid\ mask}}$$
+2. $${\color{orange}\textsf{Open\ Sequental\ data\ set\ for\ view.\ Try\ to\ input\ something}}$$
+3. $${\color{orange}\textsf{Open\ member\ of\ partitioned\ data\ set.\ Input\ something}}$$
+4. $${\color{orange}\textsf{Try\ to\ open\ alias}}$$
 
 ### Open datasets and members for edit
 
-1. $${\color{orange}Edit \space sequential \space data \space set}$$
-2. $${\color{orange}Edit \space member \space of \space partitioned \space data \space set}$$
-3. $${\color{orange}Edit \space two \space members \space with \space the \space same \space name \space and \space close}$$
+1. $${\color{orange}\textsf{Edit\ sequential\ data\ set}}$$
+2. $${\color{orange}\textsf{Edit\ member\ of\ partitioned\ data\ set}}$$
+3. $${\color{orange}\textsf{Edit\ two\ members\ with\ the\ same\ name\ and\ close}}$$
 
-### Copy/Cut/Paste - PDS/PDSE
+### Copy/Cut/Paste - PDS / PDS/E
 
-1. $${\color{orange}Copy \space member \space / \space USS \space file \space / \space local \space file \space to \space a \space PDS \space dataset}$$
-2. $${\color{orange}Copy \space member \space / \space USS \space file \space / \space local \space file \space to \space a \space PDS/E \space dataset}$$
-3. $${\color{orange}Do \space copy \space / \space cut \space member \space / \space USS \space file \space / \space local \space file \space to \space a \space PDS \space dataset}$$
-4. $${\color{orange}Do \space copy \space / \space cut \space member \space / \space USS \space file \space / \space local \space file \space to \space a \space PDS/E \space dataset}$$
+1. $${\color{orange}\textsf{Copy\ member\ /\ USS\ file\ /\ local\ file\ to\ a\ PDS\ dataset}}$$
+2. $${\color{orange}\textsf{Copy\ member\ /\ USS\ file\ /\ local\ file\ to\ a\ PDS/E\ dataset}}$$
+3. $${\color{orange}\textsf{Do\ copy\ /\ cut\ member\ /\ USS\ file\ /\ local\ file\ to\ a\ PDS\ dataset}}$$
+4. $${\color{orange}\textsf{Do\ copy\ /\ cut\ member\ /\ USS\ file\ /\ local\ file\ to\ a\ PDS/E\ dataset}}$$
 
 ### Validation of input into fields for dataset allocation
 
-1. $${\color{orange}For \space numeric \space fields, \space check \space messages \space for:}$$
-   - $${\color{orange}values \space outside \space the \space int \space range}$$
-   - $${\color{orange}check \space messages \space for \space non-numeric \space values}$$
-2. $${\color{orange}Enter \space the \space correct \space dataset \space names. \space with \space excess \space length, \space starting \space with \space numbers, \space with \space special \space characters}$$
+1. $${\color{orange}\textsf{For\ numeric\ fields,\ check\ messages\ for:}}$$
+   - $${\color{orange}\textsf{values\ outside\ the\ int\ range}}$$
+   - $${\color{orange}\textsf{check\ messages\ for\ non-numeric\ values}}$$
+2. $${\color{orange}\textsf{Enter\ the\ correct\ dataset\ names:}}$$
+   - $${\color{orange}\textsf{with\ excess\ length}}$$
+   - $${\color{orange}\textsf{starting\ with\ numbers}}$$
+   - $${\color{orange}\textsf{with\ special\ characters}}$$
 
 ### Validation of interrupt messages
 
-1. $${\color{orange}Interrupt \space actions \space under \space dataset:}$$
-   - $${\color{orange}allocate \space like}$$
-   - $${\color{orange}migrate}$$
-   - $${\color{orange}rename}$$
-   - $${\color{orange}delete}$$
-   - $${\color{orange}submit}$$
-2. $${\color{orange}Interrupt \space creating \space a \space new \space tso \space connection}$$
-3. $${\color{orange}Interrupt \space creating \space during \space a \space check \space of \space a \space new \space connection}$$
+1. $${\color{orange}\textsf{Interrupt\ actions\ under\ dataset:}}$$
+   - $${\color{orange}\textsf{allocate\ like}}$$
+   - $${\color{orange}\textsf{migrate}}$$
+   - $${\color{orange}\textsf{rename}}$$
+   - $${\color{orange}\textsf{delete}}$$
+   - $${\color{orange}\textsf{submit}}$$
+2. $${\color{orange}\textsf{Interrupt\ creating\ a\ new\ tso\ connection}}$$
+3. $${\color{orange}\textsf{Interrupt\ creating\ during\ a\ check\ of\ a\ new\ connection}}$$
 
 ### TSO console
 
-1. $${\color{orange}Create \space a \space TSO \space Session}$$
-2. $${\color{orange}Open \space a \space TSO \space Console}$$
-3. $${\color{orange}Enter \space TSO \space commands: \space Allocate, \space Delete, \space Rename}$$
-4. $${\color{orange}Click \space Cancel \space command \space (PA1)}$$
-5. $${\color{orange}Submit \space pull \space and \space sleep \space Rexx \space scripts}$$
+1. $${\color{orange}\textsf{Create\ a\ TSO\ Session}}$$
+2. $${\color{orange}\textsf{Open\ a\ TSO\ Console}}$$
+3. $${\color{orange}\textsf{Enter\ TSO\ commands:\ Allocate,\ Delete,\ Rename}}$$
+4. $${\color{orange}\textsf{Click\ Cancel\ command\ (PA1)}}$$
+5. $${\color{orange}\textsf{Submit\ pull\ and\ sleep\ Rexx\ scripts}}$$
+
+### Delete multiple files / folders / datasets
+
+1. $${\color{orange}\textsf{Try\ delete\ invalid\ combination:}}$$
+   1. $${\color{orange}\textsf{dataset\ /\ member\ and\ USS\ file}}$$
+   2. $${\color{orange}\textsf{dataset\ /\ member\ and\ working\ set}}$$
+   3. $${\color{orange}\textsf{dataset\ /\ member\ and\ USS\ folder}}$$
+   4. $${\color{orange}\textsf{sequential\ dataset\ and\ member}}$$
+   5. $${\color{orange}\textsf{USS\ file\ and\ non-ancestor\ folder}}$$
+   6. $${\color{orange}\textsf{USS\ file\ and\ workspace}}$$
+   7. $${\color{orange}\textsf{USS\ folder\ and\ workspace\ }}$$
+   8. $${\color{orange}\textsf{member\ and\ non\ parent\ dataset}}$$
+2. $${\color{orange}\textsf{Try\ delete\ valid\ combinations:}}$$
+   1. $${\color{orange}\textsf{several\ members\ /\ datasets}}$$
+   2. $${\color{orange}\textsf{several\ USS\ files\ /\ folder}}$$
+   3. $${\color{orange}\textsf{file\ and\ ancestor\ folder}}$$
+   4. $${\color{orange}\textsf{several\ working\ sets}}$$
+   5. $${\color{orange}\textsf{member\ and\ parent\ dataset}}$$
+
+### Add valid connection
+
+1. $${\color{orange}\textsf{Go\ to\ File\ ->\ Settings\ ->\ Zowe\ Explorer}}$$
+2. $${\color{orange}\textsf{In\ z/OSMF\ Connections\ click\ +}}$$
+3. Set fields with valid data:
+   - Connection name: Z23D
+   - Connection URL: https://test.com:10443
+   - Username: zosmf
+   - Password: *****
+   - Accept self-signed certificates: V
+4. Click OK
+5. Repeat step 3 adding several spaces after URL / $${\color{orange}\textsf{user}}$$ / $${\color{orange}\textsf{password}}$$ (? - not sure if we should check password triming)
+6. $${\color{orange}\textsf{Add\ connection\ with\ the\ same\ URL}}$$
+7. Add connection using "+" in the explorer view
+8. Repeat 1-3 with too long name (200 "b")
+
+### Add invalid connection
+
+1. $${\color{orange}\textsf{Add\ connection\ with\ invalid\ URL:}}$$
+   - https://test.com:10444
+   - https://test1.com:10443
+2. $${\color{orange}\textsf{Click\ OK}}$$
+3. $${\color{orange}\textsf{Add\ connection\ with\ invalid\ (non-existent,\ invalid\ by\ RACF\ -\ e.g.\ personal)\ credentials}}$$
+4. Add connection with self-signed certificate and unchecked "Accept self-signed SSL certiаficates"
+5. Try to add connection with incorrect URL, e.g. zzz
+6. $${\color{orange}\textsf{Add\ connection\ with\ very\ long\ name}}$$
+7. Add 2 connections with the same name
+
+### Edit existing connection
+
+1. $${\color{orange}\textsf{Get\ existing\ connection\ with\ correct\ information,\ edit\ name,\ username,\ password\ (one\ field\ in\ one\ time)}}$$
+2. Get connection with invalid information - change it to correct
+3. Edit connection URL: correct to incorrect and back
+4. $${\color{orange}\textsf{Change\ value\ of\ "Accept\ self-signed\ SSL\ certificates"}}$$
+5. Change value of "Accept self-signed SSL certificates" from unchecked to checked
 
 ## Consistency tracking
 
@@ -201,7 +258,11 @@ To track the consistency of the test suite, the next list is used:
 - [ ] [Files Explorer - Sorting](#files-explorer---sorting). Related issue: [#298](https://github.com/zowe/zowe-explorer-intellij/issues/298)
 - [ ] [Open datasets and members for view](#open-datasets-and-members-for-view). Related issue: [#299](https://github.com/zowe/zowe-explorer-intellij/issues/299)
 - [ ] [Open datasets and members for edit](#open-datasets-and-members-for-edit). Related issue: [#300](https://github.com/zowe/zowe-explorer-intellij/issues/300)
-- [ ] [Copy/Cut/Paste - PDS/PDSE](#copycutpaste---pdspdse). Related issue: [#301](https://github.com/zowe/zowe-explorer-intellij/issues/301)
+- [ ] [Copy/Cut/Paste - PDS / PDS/E](#copycutpaste---pdspdse). Related issue: [#301](https://github.com/zowe/zowe-explorer-intellij/issues/301)
 - [ ] [Validation of input into fields for dataset allocation](#validation-of-input-into-fields-for-dataset-allocation). Related issue: [#302](https://github.com/zowe/zowe-explorer-intellij/issues/302)
 - [ ] [Validation of interrupt messages](#validation-of-interrupt-messages). Related issue: [#303](https://github.com/zowe/zowe-explorer-intellij/issues/303)
 - [ ] [TSO console](#tso-console). Related issue: [#304](https://github.com/zowe/zowe-explorer-intellij/issues/304)
+- [ ] [Delete multiple files / folders / datasets](#delete-multiple-files--folders--datasets). Related issue: [#305](https://github.com/zowe/zowe-explorer-intellij/issues/305)
+- [ ] [Add valid connection](#add-valid-connection). Related issue: [#306](https://github.com/zowe/zowe-explorer-intellij/issues/306)
+- [ ] [Add invalid connection](#add-invalid-connection). Related issue: [#307](https://github.com/zowe/zowe-explorer-intellij/issues/307)
+- [ ] [Edit existing connection](#edit-existing-connection). Related issue: [#308](https://github.com/zowe/zowe-explorer-intellij/issues/308)
