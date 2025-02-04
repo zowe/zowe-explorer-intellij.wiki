@@ -143,6 +143,13 @@ There is a regression test suite exists for the plugin. To mark the consistency 
   - $${\color{orange}type}$$
 2. $${\color{orange}When \space sorting, \space the \space loading \space element \space is \space displayed \space instead \space of \space the \space data.}$$
 
+### Open datasets and members for view
+
+1. $${\color{orange}Use \space previously \space created \space WS \space with \space valid \space mask}$$
+2. $${\color{orange}Open \space Sequental \space data \space set \space for \space view. \space Try \space to \space input \space something}$$
+3. $${\color{orange}Open \space member \space of \space partitioned \space data \space set. \space Input \space something}$$
+4. $${\color{orange}Try \space to \space open \space alias}$$
+
 ## Consistency tracking
 
 To track the consistency of the test suite, the next list is used:
@@ -153,3 +160,4 @@ To track the consistency of the test suite, the next list is used:
 - [ ] [Copy/Cut/Paste - Sequential, PDS, Member](#copycutpaste---sequential-pds-member). Related issue: [#288](https://github.com/zowe/zowe-explorer-intellij/issues/288)
 - [ ] [Drag&Drop - Sequential, PDS, Member](#dragdrop---sequential-pds-member). Related issue: [#297](https://github.com/zowe/zowe-explorer-intellij/issues/297)
 - [ ] [Files Explorer - Sorting](#files-explorer---sorting). Related issue: [#298](https://github.com/zowe/zowe-explorer-intellij/issues/298)
+- [ ] [Open datasets and members for view](#open-datasets-and-members-for-view). Related issue: [#299](https://github.com/zowe/zowe-explorer-intellij/issues/299)
