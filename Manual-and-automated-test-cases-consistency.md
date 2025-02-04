@@ -150,6 +150,12 @@ There is a regression test suite exists for the plugin. To mark the consistency 
 3. $${\color{orange}Open \space member \space of \space partitioned \space data \space set. \space Input \space something}$$
 4. $${\color{orange}Try \space to \space open \space alias}$$
 
+### Open datasets and members for edit
+
+1. $${\color{orange}Edit \space sequential \space data \space set}$$
+2. $${\color{orange}Edit \space member \space of \space partitioned \space data \space set}$$
+3. $${\color{orange}Edit \space two \space members \space with \space the \space same \space name \space and \space close}$$
+
 ## Consistency tracking
 
 To track the consistency of the test suite, the next list is used:
@@ -161,3 +167,4 @@ To track the consistency of the test suite, the next list is used:
 - [ ] [Drag&Drop - Sequential, PDS, Member](#dragdrop---sequential-pds-member). Related issue: [#297](https://github.com/zowe/zowe-explorer-intellij/issues/297)
 - [ ] [Files Explorer - Sorting](#files-explorer---sorting). Related issue: [#298](https://github.com/zowe/zowe-explorer-intellij/issues/298)
 - [ ] [Open datasets and members for view](#open-datasets-and-members-for-view). Related issue: [#299](https://github.com/zowe/zowe-explorer-intellij/issues/299)
+- [ ] [Open datasets and members for edit](#open-datasets-and-members-for-edit). Related issue: [#300](https://github.com/zowe/zowe-explorer-intellij/issues/300)
