@@ -246,6 +246,15 @@ There is a regression test suite exists for the plugin. To mark the consistency 
 4. $${\color{orange}\textsf{Change\ value\ of\ "Accept\ self-signed\ SSL\ certificates"}}$$
 5. Change value of "Accept self-signed SSL certificates" from unchecked to checked
 
+### Delete connection
+
+1. Delete connection that has unique URL
+2. $${\color{orange}\textsf{Delete\ connection\ that\ shares\ URL}}$$
+3. Delete connection with assigned working sets
+4. Delete connection with assigned JES working sets
+5. Delete connection with assigned working sets and JES working sets
+6. $${\color{orange}\textsf{Delete\ all\ connections}}$$
+
 ## Consistency tracking
 
 To track the consistency of the test suite, the next list is used:
@@ -266,3 +275,4 @@ To track the consistency of the test suite, the next list is used:
 - [ ] [Add valid connection](#add-valid-connection). Related issue: [#306](https://github.com/zowe/zowe-explorer-intellij/issues/306)
 - [ ] [Add invalid connection](#add-invalid-connection). Related issue: [#307](https://github.com/zowe/zowe-explorer-intellij/issues/307)
 - [ ] [Edit existing connection](#edit-existing-connection). Related issue: [#308](https://github.com/zowe/zowe-explorer-intellij/issues/308)
+- [ ] [Delete connection](#delete-connection). Related issue: [#312](https://github.com/zowe/zowe-explorer-intellij/issues/312)
