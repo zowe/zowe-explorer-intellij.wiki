@@ -255,12 +255,26 @@ There is a regression test suite exists for the plugin. To mark the consistency 
 5. Delete connection with assigned working sets and JES working sets
 6. $${\color{orange}\textsf{Delete\ all\ connections}}$$
 
-### Create working set with valid masks
+### Create a working set with valid masks
 
 1. In Files Explorer view click "+", select "Working Set"
 2. Create a working set with masks:
    - TEST\.\*, test1\.\*, TEST\.IJM\@\., TEST\*, WWW\.\*, TEST\.IJM\@, mask with maximal length of 44 chars, test.\*\*, test.\@\#\%, test.\@\#\%.\*, test
    - mask: /u, /u/<your user>, /etc/ssh, etc///ssh, /uuu
+
+### Check name and masks validation in working set (z/OS datasets)
+
+1. $${\color{orange}\textsf{Create\ a\ working\ set\ with\ very\ long\ name\ (200\ symbols)}}$$
+2. Add a string to a working set name field: WS1
+3. $${\color{orange}\textsf{Try\ create\ a\ working\ set\ without\ a\ mask}}$$
+4. Try to add several masks and check the error after Ok is clicked:
+   - two identical masks
+   - mask with an HLQ started with a number ("1test.*")
+   - mask with special characters, except @,#,$,- ("test.{!")
+   - mask with an HLQ part that is more than 8 chars ("test.A23456789.")
+   - mask with a length more than 44 chars
+   - mask ended with dot ("TEST.")
+   - mask with incorrect asterisks amount ("zosmfad.***")
 
 ## Consistency tracking
 
@@ -283,4 +297,5 @@ To track the consistency of the test suite, the next list is used:
 - [ ] [Add invalid connection](#add-invalid-connection). Related issue: [#307](https://github.com/zowe/zowe-explorer-intellij/issues/307)
 - [ ] [Edit existing connection](#edit-existing-connection). Related issue: [#308](https://github.com/zowe/zowe-explorer-intellij/issues/308)
 - [ ] [Delete connection](#delete-connection). Related issue: [#312](https://github.com/zowe/zowe-explorer-intellij/issues/312)
-- [ ] [Create working set with valid masks]. Related issue: [#313](https://github.com/zowe/zowe-explorer-intellij/issues/313)
+- [ ] [Create a working set with valid masks](https://github.com/zowe/zowe-explorer-intellij/wiki/Manual-and-automated-test-cases-consistency#create-a-working-set-with-valid-masks). Related issue: [#313](https://github.com/zowe/zowe-explorer-intellij/issues/313)
+- [ ] [Check name and masks validation in working set (z/OS datasets)](https://github.com/zowe/zowe-explorer-intellij/wiki/Manual-and-automated-test-cases-consistency#check-name-and-masks-validation-in-working-set-zos-datasets). Related issue: [#314](https://github.com/zowe/zowe-explorer-intellij/issues/314)
