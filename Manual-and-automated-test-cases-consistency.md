@@ -20,14 +20,14 @@ There is a regression test suite exists for the plugin. To mark the consistency 
    * V
    * VA
    * VB
-   * $${\color{orange}\textsf{U}}$$
+   * $${\color{orange}\textsf{U\ (should\ be\ handled\ separately\ later)}}$$
 
 5. Use dataset organizations:
    - Partitioned (PO)
    - Sequential (PS)
    - Partitioned Extended (PO-E)
    - Dataset parameters
-   - Allocation unit = 80
+   - Allocation unit = TRK $${\color{orange}\textsf{/\ CYL}}$$
    - Primary allocation = 10
    - Secondary allocation = 1
    - Directory = 1
