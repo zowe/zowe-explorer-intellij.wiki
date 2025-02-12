@@ -6,6 +6,11 @@ There is a regression test suite exists for the plugin. To mark the consistency 
 
 * $${\color{orange}\textsf{ this\ text\ means\ that\ the\ steps\ are\ present\ in\ manual\ test\ suite\ and\ are\ missing\ in\ automated\ test\ suite}}$$
 
+To define a new test in this page, it should contain such sections as:
+1. **Prereqs** - the prerequisites for the test to be completed successfully
+2. **Execution** - the test execution steps to achieve expected results
+3. **Expected results** - the expected results of the test execution
+
 ## Regression test suite
 
 ### Allocate data sets
