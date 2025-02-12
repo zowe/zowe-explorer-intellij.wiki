@@ -10,6 +10,10 @@ There is a regression test suite exists for the plugin. To mark the consistency 
 
 ### Allocate data sets
 
+**Prereqs:** 
+- a mask for the related datasets is created (e.g. <HLQ>.*).
+
+**Execution:**
 1. Click with the right mouse button on any working set
 2. Click **New** -> **Dataset**
 3. Input desired valid parameters into a data set allocation window and click OK.
@@ -23,6 +27,7 @@ There is a regression test suite exists for the plugin. To mark the consistency 
    * $${\color{orange}\textsf{U\ (should\ be\ handled\ separately\ later)}}$$
 
 5. Use dataset organizations:
+
    - Partitioned (PO)
    - Sequential (PS)
    - Partitioned Extended (PO-E)
@@ -34,6 +39,9 @@ There is a regression test suite exists for the plugin. To mark the consistency 
    - LRECL = 3200 if Format is "F" else 80
    - Block size = 3200
    - Average block Length = 0
+
+**Expected results:**
+- after the refresh on the mask is triggered, it should show the list of the newly created datasets
 
 ### Allocating data sets with invalid parameters
 
