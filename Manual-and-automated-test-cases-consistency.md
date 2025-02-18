@@ -4,7 +4,8 @@ This page provides a description of a regression test suite for the plugin
 
 There is a regression test suite exists for the plugin. To mark the consistency between manual and automated regression test cases, some indications are applied:
 
-* $${\color{orange}\textsf{ this\ text\ means\ that\ the\ steps\ are\ present\ in\ manual\ test\ suite\ and\ are\ missing\ in\ automated\ test\ suite}}$$
+* $${\color{orange}\textsf{this\ text\ means\ that\ the\ steps\ are\ present\ in\ manual\ test\ suite\ and\ are\ missing\ in\ automated\ test\ suite}}$$
+* $${\color{green}\textsf{this\ text\ means\ that\ the\ testcase\ is\ automated\ and\ could\ be\ run}}$$
 
 To define a new test in this page, it should contain such sections as:
 1. **Prereqs** - the prerequisites for the test to be completed successfully
@@ -13,7 +14,7 @@ To define a new test in this page, it should contain such sections as:
 
 ## Regression test suite
 
-### Allocate data sets
+### $${\color{green}\textsf{Allocate\ data\ sets}}$$
 
 **Prereqs:** 
 - a mask for the related datasets is created (e.g. <HLQ>.*).
