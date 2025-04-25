@@ -317,8 +317,8 @@ To define a new test in this page, it should contain such sections as:
    - Delete the newly created mask
    - Exit Settings, check that the new mask does not appear in the Zowe Explorer window anymore
 3. $${\color{orange}\textsf{Delete\ all\ masks}}$$
-   - $${\color{orange}\textsf{Open\ Settings\ with\ the\ toolbar\ button,\ select\ Working\ Sets\ tab}}$$
-   - $${\color{orange}\textsf{Select\ working\ set\ 1,\ click\ Edit}}$$
+   - $${\color{orange}\textsf{Open\ Settings\ with\ the\ toolbar\ button\,\ select\ Working\ Sets\ tab}}$$
+   - $${\color{orange}\textsf{Select\ working\ set\ 1\,\ click\ Edit}}$$
    - $${\color{orange}\textsf{Delete\ all\ masks\ from\ the\ working\ set,\ click\ Ok}}$$
    - $${\color{orange}\textsf{Exit\ Settings,\ check\ that\ there\ are\ no\ any\ masks\ in\ the\ Zowe\ Explorer\ window\ under\ the\ specified\ working\ set}}$$
 4. Change connection from valid to invalid:
