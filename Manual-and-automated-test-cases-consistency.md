@@ -5,7 +5,9 @@ This page provides a description of a regression test suite for the plugin
 There is a regression test suite exists for the plugin. To mark the consistency between manual and automated regression test cases, some indications are applied:
 
 * $${\color{orange}\textsf{this\ text\ means\ that\ the\ steps\ are\ present\ in\ manual\ test\ suite\ and\ are\ missing\ in\ automated\ test\ suite}}$$
-* $${\color{green}\textsf{this\ text\ means\ that\ the\ testcase\ is\ automated\ and\ could\ be\ run}}$$
+* ✅ - the testcase is automated
+* 🔁 - automation is in progress
+* ✋ - the testcase is still manual
 
 To define a new test in this page, it should contain such sections as:
 1. **Prereqs** - the prerequisites for the test to be completed successfully
@@ -14,7 +16,7 @@ To define a new test in this page, it should contain such sections as:
 
 ## Regression test suite
 
-### $${\color{green}\textsf{Allocate\ data\ sets}}$$
+### ✅ Allocate data sets
 
 **Prereqs:** 
 - a mask for the related datasets is created (e.g. <HLQ>.*).
@@ -49,7 +51,7 @@ To define a new test in this page, it should contain such sections as:
 **Expected results:**
 - after the refresh on the mask is triggered, it should show the list of the newly created datasets
 
-### Allocating data sets with invalid parameters
+### 🔁 Allocating data sets with invalid parameters
 
 1. Check all fields interface validation:
 
@@ -84,7 +86,7 @@ To define a new test in this page, it should contain such sections as:
 | 6 | A23.A23 | PO | TRK | 10 | 0 | 1 | FB | 80 | -1 | 0 |
 | 7 | A23.A23 | PO | TRK | 10 | 0 | 1 | FB | 80 | 3200 | -1 |
 
-### Create member in partitioned data set
+### ✋ Create member in partitioned data set
 
 1. $${\color{orange}\textsf{Click\ with\ the\ right\ mouse\ button\ on\ any\ library\ type\ data\ set.\ Click\ New\ ->\ Member.\ Enter\ the\ new\ member\ name\ and\ click\ ok.}}$$
 2. $${\color{orange}\textsf{Try\ to\ create\ members\ with\ invalid\ names\ (too\ long,\ start\ with\ digit,\ contain\ incorrect\ chars).}}$$
@@ -106,7 +108,7 @@ To define a new test in this page, it should contain such sections as:
 5. Call and check property for the USS file
 6. Call and check property for the USS dir
 
-### Copy/Cut/Paste - Sequential, PDS, Member
+### ✋ Copy/Cut/Paste - Sequential, PDS, Member
 
 1. $${\color{orange}\textsf{Right\ click\ on\ the\ member\ ->\ Click\ copy\ (or\ Choose\ member\ ->\ Click\ CTRL\ +\ C)}}$$
 2. $${\color{orange}\textsf{Right\ click\ on\ the\ another\ dataset\ ->\ Click\ paste\ (or \ Choose\ another\ dataset\ ->\ Click\ CTRL\ +\ V).}}$$
@@ -129,7 +131,7 @@ To define a new test in this page, it should contain such sections as:
 19. $${\color{orange}\textsf{Do\ copy\ non\ pds\ dataset\ to\ dataset\ with\ member\ name\ same\ to\ non\ pds\ (dataset\ ZOSMFAD.TEST\ and\ member\ name\ TEST).\ then\ choose\ "Decide\ for\ Each\ ->\ use\ new\ name"}}$$
 20. $${\color{orange}\textsf{Repeat\ steps\ 1-16\ in\ cross-system\ case}}$$
 
-### Drag&Drop - Sequential, PDS, Member
+### ✋ Drag&Drop - Sequential, PDS, Member
 
 1. $${\color{orange}\textsf{Drag\ a\ member\ to\ another\ dataset.\ Click\ Yes.}}$$
 2. $${\color{orange}\textsf{Drag\ a\ member\ to\ another\ dataset.\ Click\ No\ (or\ close\ the\ window).}}$$
@@ -149,7 +151,7 @@ To define a new test in this page, it should contain such sections as:
 16. $${\color{orange}\textsf{Repeat\ steps\ 8-14\ for\ PDS.}}$$
 17. $${\color{orange}\textsf{Repeat\ steps\ 1-16\ for\ multiple\ files.}}$$
 
-### Files Explorer - Sorting
+### ✋ Files Explorer - Sorting
 
 1. $${\color{orange}\textsf{Check\ sorting\ by:}}$$
    - $${\color{orange}\textsf{name}}$$
@@ -157,27 +159,27 @@ To define a new test in this page, it should contain such sections as:
    - $${\color{orange}\textsf{type}}$$
 2. $${\color{orange}\textsf{When\ sorting,\ the\ loading\ element\ is\ displayed\ instead\ of\ the\ data.}}$$
 
-### Open datasets and members for view
+### ✋ Open datasets and members for view
 
 1. $${\color{orange}\textsf{Use\ previously\ created\ WS\ with\ valid\ mask}}$$
 2. $${\color{orange}\textsf{Open\ Sequental\ data\ set\ for\ view.\ Try\ to\ input\ something}}$$
 3. $${\color{orange}\textsf{Open\ member\ of\ partitioned\ data\ set.\ Input\ something}}$$
 4. $${\color{orange}\textsf{Try\ to\ open\ alias}}$$
 
-### Open datasets and members for edit
+### ✋ Open datasets and members for edit
 
 1. $${\color{orange}\textsf{Edit\ sequential\ data\ set}}$$
 2. $${\color{orange}\textsf{Edit\ member\ of\ partitioned\ data\ set}}$$
 3. $${\color{orange}\textsf{Edit\ two\ members\ with\ the\ same\ name\ and\ close}}$$
 
-### Copy/Cut/Paste - PDS / PDS/E
+### ✋ Copy/Cut/Paste - PDS / PDS/E
 
 1. $${\color{orange}\textsf{Copy\ member\ /\ USS\ file\ /\ local\ file\ to\ a\ PDS\ dataset}}$$
 2. $${\color{orange}\textsf{Copy\ member\ /\ USS\ file\ /\ local\ file\ to\ a\ PDS/E\ dataset}}$$
 3. $${\color{orange}\textsf{Do\ copy\ /\ cut\ member\ /\ USS\ file\ /\ local\ file\ to\ a\ PDS\ dataset}}$$
 4. $${\color{orange}\textsf{Do\ copy\ /\ cut\ member\ /\ USS\ file\ /\ local\ file\ to\ a\ PDS/E\ dataset}}$$
 
-### Validation of input into fields for dataset allocation
+### ✋ Validation of input into fields for dataset allocation
 
 1. $${\color{orange}\textsf{For\ numeric\ fields,\ check\ messages\ for:}}$$
    - $${\color{orange}\textsf{values\ outside\ the\ int\ range}}$$
@@ -187,7 +189,7 @@ To define a new test in this page, it should contain such sections as:
    - $${\color{orange}\textsf{starting\ with\ numbers}}$$
    - $${\color{orange}\textsf{with\ special\ characters}}$$
 
-### Validation of interrupt messages
+### ✋ Validation of interrupt messages
 
 1. $${\color{orange}\textsf{Interrupt\ actions\ under\ dataset:}}$$
    - $${\color{orange}\textsf{allocate\ like}}$$
@@ -198,7 +200,7 @@ To define a new test in this page, it should contain such sections as:
 2. $${\color{orange}\textsf{Interrupt\ creating\ a\ new\ tso\ connection}}$$
 3. $${\color{orange}\textsf{Interrupt\ creating\ during\ a\ check\ of\ a\ new\ connection}}$$
 
-### TSO console
+### ✋ TSO console
 
 1. $${\color{orange}\textsf{Create\ a\ TSO\ Session}}$$
 2. $${\color{orange}\textsf{Open\ a\ TSO\ Console}}$$
@@ -206,7 +208,7 @@ To define a new test in this page, it should contain such sections as:
 4. $${\color{orange}\textsf{Click\ Cancel\ command\ (PA1)}}$$
 5. $${\color{orange}\textsf{Submit\ pull\ and\ sleep\ Rexx\ scripts}}$$
 
-### Delete multiple files / folders / datasets
+### ✋ Delete multiple files / folders / datasets
 
 1. $${\color{orange}\textsf{Try\ delete\ invalid\ combination:}}$$
    1. $${\color{orange}\textsf{dataset\ /\ member\ and\ USS\ file}}$$
@@ -224,7 +226,7 @@ To define a new test in this page, it should contain such sections as:
    4. $${\color{orange}\textsf{several\ working\ sets}}$$
    5. $${\color{orange}\textsf{member\ and\ parent\ dataset}}$$
 
-### Add valid connection
+### ✋ Add valid connection
 
 1. $${\color{orange}\textsf{Go\ to\ File\ ->\ Settings\ ->\ Zowe\ Explorer}}$$
 2. $${\color{orange}\textsf{In\ z/OSMF\ Connections\ click\ +}}$$
@@ -240,7 +242,7 @@ To define a new test in this page, it should contain such sections as:
 7. Add connection using "+" in the explorer view
 8. Repeat 1-3 with too long name (200 "b")
 
-### Add invalid connection
+### ✋ Add invalid connection
 
 1. $${\color{orange}\textsf{Add\ connection\ with\ invalid\ URL:}}$$
    - https://test.com:10444
@@ -252,7 +254,7 @@ To define a new test in this page, it should contain such sections as:
 6. $${\color{orange}\textsf{Add\ connection\ with\ very\ long\ name}}$$
 7. Add 2 connections with the same name
 
-### Edit existing connection
+### ✋ Edit existing connection
 
 1. $${\color{orange}\textsf{Get\ existing\ connection\ with\ correct\ information,\ edit\ name,\ username,\ password\ (one\ field\ in\ one\ time)}}$$
 2. Get connection with invalid information - change it to correct
@@ -260,7 +262,7 @@ To define a new test in this page, it should contain such sections as:
 4. $${\color{orange}\textsf{Change\ value\ of\ "Accept\ self-signed\ SSL\ certificates"}}$$
 5. Change value of "Accept self-signed SSL certificates" from unchecked to checked
 
-### Delete connection
+### ✋ Delete connection
 
 1. Delete connection that has unique URL
 2. $${\color{orange}\textsf{Delete\ connection\ that\ shares\ URL}}$$
@@ -269,14 +271,14 @@ To define a new test in this page, it should contain such sections as:
 5. Delete connection with assigned working sets and JES working sets
 6. $${\color{orange}\textsf{Delete\ all\ connections}}$$
 
-### Create a working set with valid masks
+### ✋ Create a working set with valid masks
 
 1. In Files Explorer view click "+", select "Working Set"
 2. Create a working set with masks:
    - TEST\.\*, test1\.\*, TEST\.IJM\@\., TEST\*, WWW\.\*, TEST\.IJM\@, mask with maximal length of 44 chars, test.\*\*, test.\@\#\%, test.\@\#\%.\*, test
    - mask: /u, /u/<your user>, /etc/ssh, etc///ssh, /uuu
 
-### Check name and masks validation in working set (z/OS datasets)
+### ✋ Check name and masks validation in working set (z/OS datasets)
 
 1. $${\color{orange}\textsf{Create\ a\ working\ set\ with\ very\ long\ name\ (200\ symbols)}}$$
 2. Add a string to a working set name field: WS1
