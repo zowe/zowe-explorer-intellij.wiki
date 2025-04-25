@@ -292,6 +292,57 @@ To define a new test in this page, it should contain such sections as:
    - mask ended with dot ("TEST.")
    - mask with incorrect asterisks amount ("zosmfad.***")
 
+### ✋ Edit working set
+
+**Prereqs:**
+
+1. Create a valid connection
+2. Create an invalid connection
+3. Create a working set 1 with a valid connection and masks: "$ZOS_USERID.*", "", "zosmfad.**", ".@#%"
+4. Create a working set 2 with a valid connection and masks: "zosmfad", "z\os", "zosmfad.**"
+5. Create a working set 3 with a valid connection and no masks
+
+**Execution:**
+
+1. Add a new mask
+   - Open Settings with the toolbar button, select Working Sets tab
+   - Select working set 1, click Edit
+   - In the dialog, add a new mask "/u/zosmfad"
+   - Exit Settings, check that the new mask appears in the Zowe Explorer window
+   - Using a context menu, try to add a new mask with the same value as the already created one
+   - Check that it is impossible, and the error message appears
+2. Delete a mask
+   - Open Settings with the toolbar button, select Working Sets tab
+   - Select working set 1, click Edit
+   - Delete the newly created mask
+   - Exit Settings, check that the new mask does not appear in the Zowe Explorer window anymore
+3. $${\color{orange}\textsf{Delete\ all\ masks}}$$
+   - $${\color{orange}\textsf{Open\ Settings\ with\ the\ toolbar\ button,\ select\ Working\ Sets\ tab}}$$
+   - $${\color{orange}\textsf{Select\ working\ set\ 1,\ click\ Edit}}$$
+   - $${\color{orange}\textsf{Delete\ all\ masks\ from\ the\ working\ set,\ click\ Ok}}$$
+   - $${\color{orange}\textsf{Exit\ Settings,\ check\ that\ there\ are\ no\ any\ masks\ in\ the\ Zowe\ Explorer\ window\ under\ the\ specified\ working\ set}}$$
+4. Change connection from valid to invalid:
+   - Open Settings with the toolbar button, select Working Sets tab
+   - Select working set 2, click Edit
+   - Change the connection of the working set to the invalid one, save
+   - Exit Settings, in the Zowe Explorer, reveal the working set masks list, open any mask
+   - Check that the correct error message appears
+5. Change connection from invalid to valid:
+   - Open Settings with the toolbar button, select Working Sets tab
+   - Select working set 2, click Edit
+   - Change the connection of the working set to the valid one, save
+   - Exit Settings, in the Zowe Explorer, reveal the working set masks list, open any mask
+   - Check that the datasets or files list appears
+6. Edit a working set from context menu:
+   - Click the right mouse button on the working set 2, select Edit
+   - Add a new mask "/u/zosmfad", click Ok
+   - Check that the mask is added in the Zowe Explorer view
+7. Rename the working set:
+   - Click the right mouse button on the working set 2, select Rename
+   - Set the same name as the working set 3, check that error appears
+   - Change the name to a new unique one, click Ok
+   - Check that the name is changed in the Zowe Explorer view
+
 ## Consistency tracking
 
 To track the consistency of the test suite, the next list is used:
@@ -315,3 +366,4 @@ To track the consistency of the test suite, the next list is used:
 - [ ] [Delete connection](#delete-connection). Related issue: [#312](https://github.com/zowe/zowe-explorer-intellij/issues/312)
 - [ ] [Create a working set with valid masks](https://github.com/zowe/zowe-explorer-intellij/wiki/Manual-and-automated-test-cases-consistency#create-a-working-set-with-valid-masks). Related issue: [#313](https://github.com/zowe/zowe-explorer-intellij/issues/313)
 - [ ] [Check name and masks validation in working set (z/OS datasets)](https://github.com/zowe/zowe-explorer-intellij/wiki/Manual-and-automated-test-cases-consistency#check-name-and-masks-validation-in-working-set-zos-datasets). Related issue: [#314](https://github.com/zowe/zowe-explorer-intellij/issues/314)
+- [ ] [Edit working set](https://github.com/zowe/zowe-explorer-intellij/wiki/Manual-and-automated-test-cases-consistency#edit-working-set). Related issue: [#329](https://github.com/zowe/zowe-explorer-intellij/issues/329)
