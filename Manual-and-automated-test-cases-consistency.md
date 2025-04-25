@@ -91,7 +91,7 @@ To define a new test in this page, it should contain such sections as:
 1. $${\color{orange}\textsf{Click\ with\ the\ right\ mouse\ button\ on\ any\ library\ type\ data\ set.\ Click\ New\ ->\ Member.\ Enter\ the\ new\ member\ name\ and\ click\ ok.}}$$
 2. $${\color{orange}\textsf{Try\ to\ create\ members\ with\ invalid\ names\ (too\ long,\ start\ with\ digit,\ contain\ incorrect\ chars).}}$$
 
-### Verify data sets and members properties
+### ✋ Verify data sets and members properties
 
 1. $${\color{orange}\textsf{Right\ click\ on\ dataset\ ->\ Properties}}$$
 2. Create:
