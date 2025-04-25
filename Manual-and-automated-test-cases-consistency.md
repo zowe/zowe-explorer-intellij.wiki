@@ -317,27 +317,27 @@ To define a new test in this page, it should contain such sections as:
    - Delete the newly created mask
    - Exit Settings, check that the new mask does not appear in the Zowe Explorer window anymore
 3. $${\color{orange}\textsf{Delete\ all\ masks}}$$
-   - $${\color{orange}\textsf{Open\ Settings\ with\ the\ toolbar\ button\,\ select\ Working\ Sets\ tab}}$$
-   - $${\color{orange}\textsf{Select\ working\ set\ 1\,\ click\ Edit}}$$
+   - $${\color{orange}\textsf{Open\ Settings\ with\ the\ toolbar\ button,\ choose\ Working\ Sets\ tab}}$$
+   - $${\color{orange}\textsf{Choose\ working\ set\ 1,\ click\ Edit}}$$
    - $${\color{orange}\textsf{Delete\ all\ masks\ from\ the\ working\ set,\ click\ Ok}}$$
    - $${\color{orange}\textsf{Exit\ Settings,\ check\ that\ there\ are\ no\ any\ masks\ in\ the\ Zowe\ Explorer\ window\ under\ the\ specified\ working\ set}}$$
-4. Change connection from valid to invalid:
+4. Change connection from valid to invalid
    - Open Settings with the toolbar button, select Working Sets tab
    - Select working set 2, click Edit
    - Change the connection of the working set to the invalid one, save
    - Exit Settings, in the Zowe Explorer, reveal the working set masks list, open any mask
    - Check that the correct error message appears
-5. Change connection from invalid to valid:
+5. Change connection from invalid to valid
    - Open Settings with the toolbar button, select Working Sets tab
    - Select working set 2, click Edit
    - Change the connection of the working set to the valid one, save
    - Exit Settings, in the Zowe Explorer, reveal the working set masks list, open any mask
    - Check that the datasets or files list appears
-6. Edit a working set from context menu:
+6. Edit a working set from context menu
    - Click the right mouse button on the working set 2, select Edit
    - Add a new mask "/u/zosmfad", click Ok
    - Check that the mask is added in the Zowe Explorer view
-7. Rename the working set:
+7. Rename the working set
    - Click the right mouse button on the working set 2, select Rename
    - Set the same name as the working set 3, check that error appears
    - Change the name to a new unique one, click Ok
