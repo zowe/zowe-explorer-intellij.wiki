@@ -343,6 +343,117 @@ To define a new test in this page, it should contain such sections as:
    - Change the name to a new unique one, click Ok
    - Check that the name is changed in the Zowe Explorer view
 
+### ✋ Delete working set
+
+**Prereqs:**
+
+1. Create a connection 1
+2. Create a connection 2
+3. Create a working set 1 with a connection 1 and a mask for datasets
+4. Create a working set 2 with a connection 2
+5. Create a working set 3 with a connection 2
+
+**Execution:**
+1. Delete the working set 1 from a context menu, check the working set is deleted both in the Zowe Explorer view and settings
+2. $${\color{orange}\textsf{Delete\ all\ the\ rest\ working\ sets,\ check\ they\ are\ deleted\ both\ in\ the\ Zowe\ Explorer\ view\ and\ settings}}$$
+3. $${\color{orange}\textsf{Create\ 3\ working\ sets\ associated\ with\ a\ connection\ 2,\ delete\ the\ first\ one\ and\ the\ last\ one,\ check\ they\ are\ deleted\ and\ the\ remaining\ one\ is\ still\ there}}$$
+
+### ✋ Password change
+
+**Prereqs:**
+
+1. Create a valid connection 1 on a z/OS < 2.5
+2. Create a valid connection 2 on a z/OS >= 2.5
+
+**Execution:**
+
+1. $${\color{orange}\textsf{Open\ the\ connection\ 1\ Edit\ dialog,\ check\ that\ there\ is\ no\ functionality\ to\ change\ a\ password}}$$
+2. $${\color{orange}\textsf{Open\ the\ connection\ 2\ Edit\ dialog,\ change\ the\ password\ of\ the\ user's\ password\ to\ an\ invalid\ one,\ check\ that\ the\ error\ appears}}$$
+3. $${\color{orange}\textsf{Change\ the\ password\ to\ the\ correct\ one,\ check\ that\ the\ change\ is\ successful}}$$
+
+### ✋ Create a directory (USS)
+
+**Prereqs:**
+
+1. Create a valid connection, a working set and a USS mask
+
+**Execution:**
+
+1. Create a new USS directory with rwxr--rw- and a valid name, check that the folder is created and the mask is refreshed
+2. Try to create a USS directory with an incorrect name (e.g. "invalid/name" or 256 chars long), check that the errors appear
+3. Try to create a USS directory that has the same name as an already created file or folder, check that the error appears
+4. $${\color{orange}\textsf{Try\ to\ create\ a\ USS\ directory\ in\ a\ path\ without\ write\ permissions,\ check\ that\ the\ error\ appears}}$$
+
+### ✋ Create a file (USS)
+
+**Prereqs:**
+
+1. Create a valid connection, a working set and a USS mask
+
+**Execution:**
+
+1. Create a new USS file with rwx-rw-r-- and a valid name, check that the file is created and the mask is refreshed
+2. Try to create a USS file with an incorrect name (e.g. "invalid/name" or 256 chars long), check that the errors appear
+3. Try to create a USS file that has the same name as an already created file or folder, check that the error appears
+4. $${\color{orange}\textsf{Try\ to\ create\ a\ USS\ file\ in\ a\ path\ without\ write\ permissions,\ check\ that\ the\ error\ appears}}$$
+5. $${\color{orange}\textsf{Create\ a\ USS\ file,\ try\ to\ create\ a\ USS\ file\ with\ the\ same\ name,\ check\ that\ the\ error\ appears}}$$
+
+### ✋ View a file (USS)
+
+**Prereqs:**
+
+1. Create a valid connection, a working set and a USS mask
+
+**Execution:**
+
+1. $${\color{orange}\textsf{Open\ a\ USS\ file\ with\ read-write\ permissions,\ check\ that\ the\ content\ is\ displayed\ and\ is\ editable}}$$
+2. $${\color{orange}\textsf{Open\ a\ USS\ file\ with\ read\ permissions,\ check\ that\ the\ content\ is\ displayed\ and\ is\ not\ editable}}$$
+3. $${\color{orange}\textsf{Try\ to\ open\ a\ USS\ file\ without\ any\ permissions,\ check\ that\ the\ error\ appears}}$$
+
+### ✋ Edit a file (USS)
+
+**Prereqs:**
+
+1. Create a valid connection, a working set and a USS mask
+2. Create a file with some content
+
+**Execution:**
+
+1. $${\color{orange}\textsf{Create\ a\ file\ with\ rwxrw-r--,\ add\ some\ content\ in\ it,\ save}}$$
+2. $${\color{orange}\textsf{Create\ a\ file\ with\ r--r--r--,\ try\ to\ add\ some\ content,\ check\ that\ an\ error\ message\ appears}}$$
+3. $${\color{orange}\textsf{Create\ a\ file\ without\ any\ permissions,\ try\ to\ add\ some\ content,\ check\ that\ an\ error\ message\ appears}}$$
+4. $${\color{orange}\textsf{Change\ the\ file's\ permissions\ to\ rwxrw-r--,\ add\ some\ content\ and\ save\ it,\ reopen\ the\ file,\ check\ that\ the\ content\ is\ correct}}$$
+
+### ✋ Encoding (USS)
+
+**Prereqs:**
+
+1. Create a valid connection, a working set and a USS mask
+2. Create a file with some content
+
+**Execution:**
+
+1. $${\color{orange}\textsf{Create\ a\ file\ 1\ with\ rwxrw-r--,\ add\ some\ content\ in\ it,\ save}}$$
+2. $${\color{orange}\textsf{Open\ the\ file's\ properties,\ change\ it's\ encoding\ with\ "Change"\ to\ some\ encoding\ with\ visible\ changes\ on\ the\ content,\ open\ the\ file,\ check\ that\ the\ encoding\ changes\ took\ effect}}$$
+3. $${\color{orange}\textsf{Reopen\ the\ file\ 1,\ check\ that\ the\ encoding\ changes\ are\ still\ in\ effect}}$$
+4. $${\color{orange}\textsf{Create\ a\ file\ 2\ with\ rwxrw-r--,\ add\ some\ content\ in\ it,\ save}}$$
+5. $${\color{orange}\textsf{Open\ the\ file's\ properties,\ change\ it's\ encoding\ with\ "Reload"\ to\ some\ encoding\ with\ visible\ changes\ on\ the\ content,\ open\ the\ file,\ check\ that\ the\ encoding\ changes\ took\ effect}}$$
+6. $${\color{orange}\textsf{Reopen\ the\ file\ 2,\ check\ that\ the\ encoding\ changes\ are\ still\ in\ effect}}$$
+7. $${\color{orange}\textsf{Change\ the\ encoding\ of\ the\ file\ 2\ to\ the\ previous\ one,\ check\ that\ the\ content\ is\ the\ same\ as\ before\ the\ change}}$$
+
+### ✋ File and directory properties (USS)
+
+**Prereqs:**
+
+1. Create a valid connection, a working set and a USS mask
+2. Create a folder (r--r--r--) and a file with some content in it
+
+**Execution:**
+
+1. $${\color{orange}\textsf{Check\ the\ folder\ permissions,\ check\ that\ only\ permissions\ could\ be\ changed}}$$
+2. $${\color{orange}\textsf{Open\ the\ folder,\ check\ the\ file\ permissions,\ check\ that\ only\ permissions\ could\ be\ changed}}$$
+3. $${\color{orange}\textsf{Repeat\ the\ first\ two\ parts\ with\ different\ permission\ combinations}}$$
+
 ## Consistency tracking
 
 To track the consistency of the test suite, the next list is used:
@@ -367,3 +478,11 @@ To track the consistency of the test suite, the next list is used:
 - [ ] [Create a working set with valid masks](https://github.com/zowe/zowe-explorer-intellij/wiki/Manual-and-automated-test-cases-consistency#create-a-working-set-with-valid-masks). Related issue: [#313](https://github.com/zowe/zowe-explorer-intellij/issues/313)
 - [ ] [Check name and masks validation in working set (z/OS datasets)](https://github.com/zowe/zowe-explorer-intellij/wiki/Manual-and-automated-test-cases-consistency#check-name-and-masks-validation-in-working-set-zos-datasets). Related issue: [#314](https://github.com/zowe/zowe-explorer-intellij/issues/314)
 - [ ] [Edit working set](https://github.com/zowe/zowe-explorer-intellij/wiki/Manual-and-automated-test-cases-consistency#edit-working-set). Related issue: [#329](https://github.com/zowe/zowe-explorer-intellij/issues/329)
+- [ ] [Delete working set](https://github.com/zowe/zowe-explorer-intellij/wiki/Manual-and-automated-test-cases-consistency#delete-working-set). Related issue: [#330](https://github.com/zowe/zowe-explorer-intellij/issues/330)
+- [ ] [Password change](https://github.com/zowe/zowe-explorer-intellij/wiki/Manual-and-automated-test-cases-consistency#password-change). Related issue: [#331](https://github.com/zowe/zowe-explorer-intellij/issues/331)
+- [ ] [Create a directory (USS)](https://github.com/zowe/zowe-explorer-intellij/wiki/Manual-and-automated-test-cases-consistency#create-a-directory-uss). Related issue: [#332](https://github.com/zowe/zowe-explorer-intellij/issues/332)
+- [ ] [Create a file (USS)](https://github.com/zowe/zowe-explorer-intellij/wiki/Manual-and-automated-test-cases-consistency#create-a-file-uss). Related issue: [#333](https://github.com/zowe/zowe-explorer-intellij/issues/333)
+- [ ] [View a file (USS)](https://github.com/zowe/zowe-explorer-intellij/wiki/Manual-and-automated-test-cases-consistency#view-a-file-uss). Related issue: [#334](https://github.com/zowe/zowe-explorer-intellij/issues/334)
+- [ ] [Edit a file (USS)](https://github.com/zowe/zowe-explorer-intellij/wiki/Manual-and-automated-test-cases-consistency#edit-a-file-uss). Related issue: [#335](https://github.com/zowe/zowe-explorer-intellij/issues/335)
+- [ ] [Encoding (USS)](https://github.com/zowe/zowe-explorer-intellij/wiki/Manual-and-automated-test-cases-consistency#encoding-uss). Related issue: [#336](https://github.com/zowe/zowe-explorer-intellij/issues/336)
+- [ ] [File and directory properties (USS)](https://github.com/zowe/zowe-explorer-intellij/wiki/Manual-and-automated-test-cases-consistency#file-and-directory-properties-uss). Related issue: [#337](https://github.com/zowe/zowe-explorer-intellij/issues/337)
