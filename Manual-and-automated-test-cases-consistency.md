@@ -454,6 +454,23 @@ To define a new test in this page, it should contain such sections as:
 2. $${\color{orange}\textsf{Open\ the\ folder,\ check\ the\ file\ permissions,\ check\ that\ only\ permissions\ could\ be\ changed}}$$
 3. $${\color{orange}\textsf{Repeat\ the\ first\ two\ parts\ with\ different\ permission\ combinations}}$$
 
+### ✋ Rename (USS)
+
+**Prereqs:**
+
+1. Create a valid connection, a working set and a USS mask
+2. Create a folder (rwxrw-r--), a folder with the same permissions inside of the first one, and a file with some content in it
+
+**Execution:**
+
+1. $${\color{orange}\textsf{Set\ "auto-sync"\ to\ checked}}$$
+2. $${\color{orange}\textsf{Open\ the\ file,\ try\ to\ rename\ it,\ check\ that\ rename\ functions\ correctly,\ reopen\ the\ file,\ check\ the\ content\ is\ the\ same}}$$
+3. $${\color{orange}\textsf{Set\ "auto-sync"\ to\ unchecked}}$$
+4. $${\color{orange}\textsf{Open\ the\ file,\ try\ to\ rename\ it,\ check\ that\ rename\ functions\ correctly,\ check\ the\ Sync\ dialog\ appears,\ choose\ "not\ to\ sync",\ reopen\ the\ file,\ check\ the\ content\ is\ the\ same}}$$
+5. $${\color{orange}\textsf{Open\ the\ file,\ try\ to\ rename\ it,\ check\ that\ rename\ functions\ correctly,\ check\ the\ Sync\ dialog\ appears,\ choose\ "to\ sync",\ reopen\ the\ file,\ check\ the\ content\ is\ the\ same}}$$
+6. $${\color{orange}\textsf{Try\ to\ rename\ the\ internal\ folder,\ check\ the\ folder\ is\ renamed}}$$
+7. $${\color{orange}\textsf{Try\ to\ rename\ the\ external\ folder,\ check\ the\ folder\ is\ renamed\ and\ the\ content\ of\ the\ folder\ is\ the\ same}}$$
+
 ## Consistency tracking
 
 To track the consistency of the test suite, the next list is used:
@@ -486,3 +503,4 @@ To track the consistency of the test suite, the next list is used:
 - [ ] [Edit a file (USS)](#-edit-a-file-uss). Related issue: [#335](https://github.com/zowe/zowe-explorer-intellij/issues/335)
 - [ ] [Encoding (USS)](#-encoding-uss). Related issue: [#336](https://github.com/zowe/zowe-explorer-intellij/issues/336)
 - [ ] [File and directory properties (USS)](#-file-and-directory-properties-uss). Related issue: [#337](https://github.com/zowe/zowe-explorer-intellij/issues/337)
+- [ ] [Rename (USS)](#-rename-uss). Related issue: [#341](https://github.com/zowe/zowe-explorer-intellij/issues/341)
