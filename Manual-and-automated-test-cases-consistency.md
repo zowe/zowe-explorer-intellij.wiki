@@ -470,6 +470,8 @@ To define a new test in this page, it should contain such sections as:
 5. $${\color{orange}\textsf{Open\ the\ file,\ try\ to\ rename\ it,\ check\ that\ rename\ functions\ correctly,\ check\ the\ Sync\ dialog\ appears,\ choose\ "to\ sync",\ reopen\ the\ file,\ check\ the\ content\ is\ the\ same}}$$
 6. $${\color{orange}\textsf{Try\ to\ rename\ the\ internal\ folder,\ check\ the\ folder\ is\ renamed}}$$
 7. $${\color{orange}\textsf{Try\ to\ rename\ the\ external\ folder,\ check\ the\ folder\ is\ renamed\ and\ the\ content\ of\ the\ folder\ is\ the\ same}}$$
+8. $${\color{orange}\textsf{Try\ to\ rename\ the\ file\ to\ the\ same\ name\ as\ the\ internal\ folder\ has,\ check\ it\ is\ impossible,\ repeat\ the\ same\ with\ the\ folder}}$$
+9. $${\color{orange}\textsf{Try\ to\ rename\ the\ external\ folder\ while\ the\ file\ is\ open\ in\ editor,\ check\ the\ functionality\ is\ correct}}$$
 
 ## Consistency tracking
 
