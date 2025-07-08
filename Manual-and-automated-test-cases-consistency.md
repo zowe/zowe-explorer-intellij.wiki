@@ -51,12 +51,12 @@ To define a new test in this page, it should contain such sections as:
 **Expected results:**
 - after the refresh on the mask is triggered, it should show the list of the newly created datasets
 
-### 🔁 Allocating data sets with invalid parameters
+### ✅ Allocating data sets with invalid parameters
 
 1. Check all fields interface validation:
 
    * Try to input invalid data set name
-   * $${\color{orange}\textsf{Try\ to\ input\ text\ or\ special\ chars\ into\ numeric\ fields}}$$
+   * Try to input texе or special chars into numeric fields
 
 2. Try to create data set with invalid combination of parameters (fill several different here):
 
@@ -66,13 +66,13 @@ To define a new test in this page, it should contain such sections as:
    4) Record format: VB Record length: 2 Block size: 1
 
 
-3. $${\color{orange}\textsf{Try\ to\ create\ data\ set\ with\ invalid\ combination\ and\ valid\ dataset\ and\ member\ name\ of\ parameters\ (fill\ several\ different\ here).}}$$
+3. Try to create data set with invalid combination and valid dataset and member name of parameters (fill several different here).
 
-   1) $${\color{orange}\textsf{preset:\ custom\ dataset,\ Record\ format:\ V\ Record\ length:\ 1}}$$
-   2) $${\color{orange}\textsf{preset:\ sequential\ dataset,\ Record\ format:\ V\ Record\ length:\ 1}}$$
-   3) $${\color{orange}\textsf{preset:\ PDS\ dataset,\ Record\ format:\ V\ Record\ length:\ 1}}$$
-   4) $${\color{orange}\textsf{preset:\ PDS\ with\ empty\ member\ dataset,\ Record\ format:\ V\ Record\ length:\ 1}}$$
-   5) $${\color{orange}\textsf{preset:\ PDS\ with\ sample\ JCL\ member\ dataset,\ Record\ format:\ V\ Record\ length:\ 1}}$$
+   1) preset: custom dataset, Record format: V Record length: 1
+   2) preset: sequential dataset, Record format: V Record length: 1
+   3) preset: PDS dataset, Record format: V Record length: 1
+   4) preset: PDS with empty member dataset, Record format: V Record length: 1
+   5) preset: PDS with sample JCL member dataset, Record format: V Record length: 1
 
 4. Check next field config:
 
@@ -477,7 +477,7 @@ To define a new test in this page, it should contain such sections as:
 
 To track the consistency of the test suite, the next list is used:
 - [x] [Allocate data sets](#-Allocate-data-sets). Related issue: [#282](https://github.com/zowe/zowe-explorer-intellij/issues/282)
-- [ ] [Allocating data sets with invalid parameters](#-Allocating-data-sets-with-invalid-parameters). Related issue: [#284](https://github.com/zowe/zowe-explorer-intellij/issues/284)
+- [x] [Allocating data sets with invalid parameters](#-Allocating-data-sets-with-invalid-parameters). Related issue: [#284](https://github.com/zowe/zowe-explorer-intellij/issues/284)
 - [ ] [Create member in partitioned data set](#-Create-member-in-partitioned-data-set). Related issue: [#285](https://github.com/zowe/zowe-explorer-intellij/issues/285)
 - [ ] [Verify data sets and members properties](#-Verify-data-sets-and-members-properties). Related issue: [#286](https://github.com/zowe/zowe-explorer-intellij/issues/286)
 - [ ] [Copy/Cut/Paste - Sequential, PDS, Member](#-copycutpaste---sequential-pds-member). Related issue: [#288](https://github.com/zowe/zowe-explorer-intellij/issues/288)
