@@ -473,6 +473,76 @@ To define a new test in this page, it should contain such sections as:
 8. $${\color{orange}\textsf{Try\ to\ rename\ the\ file\ to\ the\ same\ name\ as\ the\ internal\ folder\ has,\ check\ it\ is\ impossible,\ repeat\ the\ same\ with\ the\ folder}}$$
 9. $${\color{orange}\textsf{Try\ to\ rename\ the\ external\ folder\ while\ the\ file\ is\ open\ in\ editor,\ check\ the\ functionality\ is\ correct}}$$
 
+### ✋ Permissions (USS)
+
+**Prereqs:**
+
+1. Create a valid connection, a working set and a USS mask
+2. Create a folder (r-xr-xr-x) and a file (r-xr-xr-x) with some content in it
+
+**Execution:**
+
+1. $${\color{orange}\textsf{Check\ that\ it\ is\ not\ possible\ to\ create\ a\ file\ in\ the\ folder\ with\ read\-only\ and\ execute\ permissions}}$$
+2. $${\color{orange}\textsf{Change\ the\ folder\ permissions\ to\ \-wx\-wx\-wx\,\ check\ that\ it\ is\ not\ possible\ to\ list\ the\ folder\ with\ write\-only\ and\ execute\ permissions}}$$
+3. $${\color{orange}\textsf{Change\ the\ folder\ permissions\ to\ rwxrw\-r\-\-}}$$
+4. $${\color{orange}\textsf{Check\ that\ it\ is\ not\ possible\ to\ change\ the\ file\ content\ with\ read\-only\ and\ execute\ permissions}}$$
+5. $${\color{orange}\textsf{Change\ the\ file\ permissions\ to\ \-wx\-wx\-wx\,\ check\ that\ it\ is\ not\ possible\ to\ open\ the\ file\ with\ write\-only\ and\ execute\ permissions}}$$
+
+### ✋ Copy file & folder (USS)
+
+**Prereqs:**
+
+1. Create a valid connection, a working set and a USS mask
+2. Create a folder (rwxrw-r--) and a file (rwxrw-r--) with some content in it
+3. Create another folder (rwxrw-r--) and another file (rwxrw-r--) with some content in it
+4. Create another folder (rwxrw-r--) and a file (rwxrw-r--) with the same name as the second one with some content in it
+
+**Execution:**
+
+1. $${\color{orange}\textsf{Right\-click\ on\ the\ first\ file\,\ choose\ \"Copy\"\ in\ the\ context\ menu\,\ right\-click\ on\ the\ second\ folder\,\ choose\ \"Paste\"\ in\ the\ context\ menu\,\ check\ that\ the\ first\ file\ is\ copied\ from\ the\ first\ folder\ to\ the\ second\ one\ and\ did\ not\ disappear\ from\ the\ first\ one}}$$
+2. $${\color{orange}\textsf{Change\ the\ content\ of\ the\ first\ file\,\ try\ to\ do\ the\ same\ action\ as\ in\ the\ first\ point\,\ check\ that\ the\ correct\ conflicts\ resolution\ mechanism\ is\ provided\,\ choose\ \"Overwrite\ for\ all\"\,\ check\ that\ the\ file\ is\ copied\ the\ same\ way\,\ open\ it\ in\ the\ second\ folder,\ check\ that\ the\ content\ is\ changed\ respectively}}$$
+3. $${\color{orange}\textsf{Repeat\ the\ second\ point\,\ but\ choose\ \"Decide\ for\ each\"\,\ then\ \"Skip\"\,\ check\ that\ in\ the\ second\ folder\ the\ content\ of\ the\ file\ is\ not\ changed}}$$
+4. $${\color{orange}\textsf{Try\ to\ copy\ the\ first\ file\ to\ the\ first\ directory\ \(recursive\ copy\)\,\ in\ the\ \"Conflicts\ resolution\"\ dialog\ choose\ \"Overwrite\ for\ all\"\,\ check\ that\ the\ content\ of\ the\ file\ is\ not\ changed}}$$
+5. $${\color{orange}\textsf{Repeat\ the\ fifth\ point\,\ choose\ \"Decide\ for\ each\"\,\ choose\ \"Use\ new\ name\"\,\ check\ that\ the\ file\ is\ copied\ with\ a\ new\ name\ and\ the\ same\ content\ as\ the\ original\ one}}$$
+6. $${\color{orange}\textsf{Copy\ the\ second\ folder\ files\ to\ the\ third\ one\,\ check\ that\ the\ correct\ conflicts\ resolution\ mechanism\ is\ provided\,\ choose\ \"Overwrite\ for\ all\"\,\ check\ that\ the\ third\ folder\ now\ contains\ the\ files\ from\ the\ second\ one\ and\ the\ original\ one\,\ that\ was\ in\ the\ third\ folder\ before\ the\ copy}}$$
+7. $${\color{orange}\textsf{Change\ the\ content\ of\ the\ files\ in\ the\ second\ folder\,\ repeat\ the\ sixth\ point\,\ but\ choose\ \"Decide\ for\ each\"\ and\ choose\ one\ \"Skip\"\ and\ one\ \"Overwrite\"\,\ check\ the\ \"Skip\"\ option\ do\ not\ change\ the\ content\ of\ the\ same\ file\ in\ the\ third\ folder\,\ and\ the\ \"Overwrite\"\ does\ the\ change}}$$
+
+### ✋ Move + D&D file & folder (USS)
+
+**Prereqs:**
+
+1. Create a valid connection, a working set and a USS mask
+2. Create a folder (rwxrw-r--) and a file (rwxrw-r--) with some content in it
+3. Create another folder (rwxrw-r--) and another file (rwxrw-r--) with some content in it
+4. Create another folder (rwxrw-r--) and a file (rwxrw-r--) with the same name as the second one with some content in it
+
+**Execution:**
+
+1. $${\color{orange}\textsf{Right\-click\ on\ the\ first\ file\,\ choose\ \"Cut\"\ in\ the\ context\ menu\,\ right\-click\ on\ the\ second\ folder\,\ choose\ \"Paste\"\ in\ the\ context\ menu\,\ check\ that\ the\ first\ file\ is\ copied\ from\ the\ first\ folder\ to\ the\ second\ one\ and\ disappear\ from\ the\ first\ one}}$$
+2. $${\color{orange}\textsf{Recreate\ the\ first\ file\,\ try\ to\ do\ the\ same\ action\ as\ in\ the\ first\ point\,\ check\ that\ the\ correct\ conflicts\ resolution\ mechanism\ is\ provided\,\ choose\ \"Overwrite\ for\ all\"\,\ check\ that\ the\ file\ is\ moved\ the\ same\ way\,\ open\ it\ in\ the\ second\ folder\,\ check\ that\ the\ content\ is\ changed\ respectively}}$$
+3. $${\color{orange}\textsf{Repeat\ the\ second\ point\,\ but\ choose\ \"Decide\ for\ each\"\,\ then\ \"Skip\"\,\ check\ that\ in\ the\ second\ folder\ the\ content\ of\ the\ file\ is\ not\ changed}}$$
+4. $${\color{orange}\textsf{Try\ to\ move\ the\ first\ file\ to\ the\ first\ directory\ \(recursive\ move\)\,\ in\ the\ \"Conflicts\ resolution\"\ dialog\ choose\ \"Overwrite\ for\ all\"\,\ check\ that\ the\ content\ of\ the\ file\ is\ not\ changed}}$$
+5. $${\color{orange}\textsf{Repeat\ the\ fifth\ point\,\ choose\ \"Decide\ for\ each\"\,\ choose\ \"Use\ new\ name\"\,\ check\ that\ the\ file\ is\ moved\ with\ a\ new\ name\ and\ the\ same\ content\ as\ the\ original\ one}}$$
+6. $${\color{orange}\textsf{Move\ the\ second\ folder\ files\ to\ the\ third\ one\ using\ \"Drag\ and\ Drop\"\ mechanism\,\ check\ that\ the\ correct\ conflicts\ resolution\ mechanism\ is\ provided\,\ choose\ \"Overwrite\ for\ all\"\,\ check\ that\ the\ third\ folder\ now\ contains\ the\ files\ from\ the\ second\ one\ and\ the\ original\ one\,\ that\ was\ in\ the\ third\ folder\ before\ the\ copy}}$$
+7. $${\color{orange}\textsf{Create\ new\ files\ in\ the\ second\ folder\,\ repeat\ the\ sixth\ point\,\ but\ choose\ \"Decide\ for\ each\"\ and\ choose\ one\ \"Skip\"\ and\ one\ \"Overwrite\"\,\ check\ the\ \"Skip\"\ option\ do\ not\ change\ the\ content\ of\ the\ same\ file\ in\ the\ third\ folder\,\ and\ the\ \"Overwrite\"\ does\ the\ change}}$$
+7. $${\color{orange}\textsf{Using\ \"Drag\ and\ Drop\"\ mechanism\,\ move\ the\ first\ folder\ to\ the\ third\ one\,\ check\ that\ the\ first\ folder\ is\ fully\ moved\ as\ the\ internal\ folder\ of\ the\ third\ one\,\ and\ the\ content\ of\ the\ files\ in\ the\ first\ folder\ stayed\ the\ same}}$$
+
+### ✋ Encoding (USS)
+
+**Prereqs:**
+
+1. Create a valid connection, a working set and a USS mask
+2. Create a folder (rwxrw-r--) and two files (rwxrw-r--) with some content in them
+
+**Execution:**
+
+1. $${\color{orange}\textsf{Open\ the\ first\ file\ in\ Editor\,\ right\-click\ on\ it\ in\ the\ Files\ Explorer\,\ choose\ \"Properties\"\,\ in\ the\ properties\ dialog\ reveal\ the\ \"File\ encoding\"\ dropdown}}$$
+2. $${\color{orange}\textsf{Choose\ \"UTF\-8\"\,\ \"Convert\"\,\ reopen\ the\ file\,\ check\ the\ content\ is\ not\ changed}}$$
+3. $${\color{orange}\textsf{Open\ the\ file\'s\ properties\,\ click\ \"Reset\ default\ encoding\"\,\ \"Convert\"\,\ reopen\ the\ file\,\ check\ the\ content\ is\ not\ changed}}$$
+4. $${\color{orange}\textsf{Repeat\ the\ first\ point\ with\ the\ second\ file\,\ choose\ \"ISO\-2022\-JP\"\,\ \"Reload\"\,\ accept\ the\ warning\,\ check\ that\ the\ content\ is\ incorrect\ for\ now}}$$
+5. $${\color{orange}\textsf{Reopen\ the\ file\,\ check\ that\ the\ content\ is\ still\ not\ readable\,\ open\ the\ file\'s\ properties\,\ click\ \"Reset\ default\ encoding\"\,\ \"Reopen\"\,\ reopen\ the\ file\,\ check\ the\ content\ is\ readable\ again}}$$
+
+
 ## Consistency tracking
 
 To track the consistency of the test suite, the next list is used:
@@ -506,3 +576,7 @@ To track the consistency of the test suite, the next list is used:
 - [ ] [Encoding (USS)](#-encoding-uss). Related issue: [#336](https://github.com/zowe/zowe-explorer-intellij/issues/336)
 - [ ] [File and directory properties (USS)](#-file-and-directory-properties-uss). Related issue: [#337](https://github.com/zowe/zowe-explorer-intellij/issues/337)
 - [ ] [Rename (USS)](#-rename-uss). Related issue: [#341](https://github.com/zowe/zowe-explorer-intellij/issues/341)
+- [ ] [Permissions (USS)](#-permissions-uss). Related issue: [#347](https://github.com/zowe/zowe-explorer-intellij/issues/347)
+- [ ] [Copy file & folder (USS)](#-copy-file--folder-uss). Related issue: [#348](https://github.com/zowe/zowe-explorer-intellij/issues/348)
+- [ ] [Move + D&D file & folder (USS)](#-move--d-d-file--folder-uss). Related issue: [#349](https://github.com/zowe/zowe-explorer-intellij/issues/349)
+- [ ] [Encoding (USS)](#-encoding-uss). Related issue: [#350](https://github.com/zowe/zowe-explorer-intellij/issues/350)
