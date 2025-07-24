@@ -562,4 +562,4 @@ To track the consistency of the test suite, the next list is used:
 - [ ] [Rename (USS)](#-rename-uss). Related issue: [#341](https://github.com/zowe/zowe-explorer-intellij/issues/341)
 - [ ] [Permissions (USS)](#-permissions-uss). Related issue: [#347](https://github.com/zowe/zowe-explorer-intellij/issues/347)
 - [ ] [Copy file & folder (USS)](#-copy-file--folder-uss). Related issue: [#348](https://github.com/zowe/zowe-explorer-intellij/issues/348)
-- [ ] [Move + D&D file & folder (USS)](#-move--d-d-file--folder-uss). Related issue: [#349](https://github.com/zowe/zowe-explorer-intellij/issues/349)
+- [ ] [Move + D&D file & folder (USS)](#-move--dd-file--folder-uss). Related issue: [#349](https://github.com/zowe/zowe-explorer-intellij/issues/349)
