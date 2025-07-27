@@ -527,6 +527,36 @@ To define a new test in this page, it should contain such sections as:
 7. $${\color{orange}\textsf{Create\ new\ files\ in\ the\ second\ folder\,\ repeat\ the\ sixth\ point\,\ but\ choose\ \"Decide\ for\ each\"\ and\ choose\ one\ \"Skip\"\ and\ one\ \"Overwrite\"\,\ check\ the\ \"Skip\"\ option\ do\ not\ change\ the\ content\ of\ the\ same\ file\ in\ the\ third\ folder\,\ and\ the\ \"Overwrite\"\ does\ the\ change}}$$
 7. $${\color{orange}\textsf{Using\ \"Drag\ and\ Drop\"\ mechanism\,\ move\ the\ first\ folder\ to\ the\ third\ one\,\ check\ that\ the\ first\ folder\ is\ fully\ moved\ as\ the\ internal\ folder\ of\ the\ third\ one\,\ and\ the\ content\ of\ the\ files\ in\ the\ first\ folder\ stayed\ the\ same}}$$
 
+### ✋ Dataset members filtering
+
+**Prereqs:**
+
+1. Create filter
+2. Delete filter
+3. Edit filter
+4. Creating a new member matching the filter
+5. Deleting a member matching the filter
+6. Error msg
+7. Checking filtration
+
+**Execution:**
+
+1. create a new dataset mask to find a dataset with multiple members. Right-click on the newly created mask in result we see "Apply Filter" menu item. click on the "Apply Filter" menu item. This will open the "Filter Children Elements" dialog with an input field and the "New filter:" label. enter filter values to limit the list of members, click OK. As a result, a new line "Filter:" with the specified filter will appear in the list of members and only those members that match the filter will be displayed.
+2. Create a filter as in point 1. Right-click on the item "Filter: {filter}" that appears in the mask. The window that appears will have 2 items: delete and edit the filter. Click "Delete Filter". As a result, the filter is canceled, the list of members is displayed the same as before the filter was applied. 
+3. Create a filter as in point 1. Right-click on the item "Filter: {filter}" that appears in the mask. The window that appears will have 2 items: delete and edit the filter. Click "Edit Filter".  This will open the "Filter Children Elements" dialog with an input field and the "New filter:" label and current filter value. Enter a new filter so that other members match it. click ok, as a result other members matching the current filter will be displayed.
+4. Create a filter as in point 1. Сreate a member in the same dataset that the filter should display. After creating a new member, it will be displayed.
+5. Create a filter as in point 1. Сreate a member in the same dataset that the filter should NOT display. After creating a new member, it will NOT be displayed.
+6. Check next error msg
+    * Try creating a filter longer than 8 characters. - "Member name must not exceed 8 characters.". Ok button is disabled.
+    * Try creating a filter with illegal characters (0-9a-Z %*). - "Member name should contain only A-Z, a-z, 0-9, *, % or national characters. Ok button is disabled.
+7. Check next filter types:
+    * Full name match filter.
+    * Filter with skipping 1 character (n%me )
+    * Filter by the beginning of the name (na*)
+    * Filter by the end of the name (*e )
+    * Filter by the beginning and end (n*e )
+
+
 ## Consistency tracking
 
 To track the consistency of the test suite, the next list is used:
@@ -563,3 +593,4 @@ To track the consistency of the test suite, the next list is used:
 - [ ] [Permissions (USS)](#-permissions-uss). Related issue: [#347](https://github.com/zowe/zowe-explorer-intellij/issues/347)
 - [ ] [Copy file & folder (USS)](#-copy-file--folder-uss). Related issue: [#348](https://github.com/zowe/zowe-explorer-intellij/issues/348)
 - [ ] [Move + D&D file & folder (USS)](#-move--dd-file--folder-uss). Related issue: [#349](https://github.com/zowe/zowe-explorer-intellij/issues/349)
+- [ ] [Dataset members filtering](#-dataset-members-filtering). Related issue: [#350](https://github.com/zowe/zowe-explorer-intellij/issues/350)
